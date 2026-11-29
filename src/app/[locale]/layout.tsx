@@ -115,9 +115,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       },
     },
     // TODO(randy): PENDIENTE — tokens de Google Search Console de Cruz #3
-    // verification: {
-    //   google: ["<TOKEN_1>", "<TOKEN_2>"],
-    // },
+    // Pinterest: verificación del sitio (no quitar)
+    verification: {
+      other: { "p:domain_verify": "fe0737ec3f430531fbb1584b4a4001f7" },
+    },
   };
 }
 
