@@ -6,20 +6,21 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz3.com/`, cuenta **clinicahcruz3@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-11-28; URL Inspection API, datos ANTIGUOS del 2026-11-23: antiguos (2026-11-23): --sin-fetch):** 98 de 100 URLs del sitemap indexadas · 2 sin indexar (2 sin datos).
+**Estado (actualizado 2026-11-29; URL Inspection API, datos ANTIGUOS del 2026-11-23: antiguos (2026-11-23): --sin-fetch):** 98 de 100 URLs del sitemap indexadas · 2 sin indexar (2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 10 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-08).
 <!-- /tandas:auto -->
 
-## Tanda 92 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026
-- [ ] https://www.clinicahispanacruz3.com/services/examenes-inmigracion  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanacruz3.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanacruz3.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanacruz3.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanacruz3.com/  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanacruz3.com/en  — cambiada 2026-11-27
+## Tanda 92 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026  ✅ PEDIDA 29/11/2026
+
+- [x] https://www.clinicahispanacruz3.com/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz3.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz3.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz3.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz3.com/  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz3.com/en  — cambiada 2026-11-27
 
 ## Tanda 93
 
