@@ -56,7 +56,7 @@ An [electrocardiogram](/services/electrocardiograma) evaluates your heart's rhyt
 Diagnosis and [chronic condition management](/services/condiciones-cronicas) with ongoing follow-up, medication adjustments and nutrition guidance, all in Spanish.
 
 ### Urinary Tract Infections
-Burning when urinating, frequent urgency or discomfort can indicate an infection. With a urine test at the clinic and, if there is an infection, your prescription is sent to your pharmacy the same day, which is how our [urinary infection treatment](/services/infecciones-urinarias) works for men who can't miss another shift.
+Burning when urinating, frequent urgency or discomfort can indicate an infection. With a urine test at the clinic and, if there is an infection, your e-prescription is sent to your pharmacy, which is how our [urinary infection treatment](/services/infecciones-urinarias) works for men who can't miss another shift.
 
 ### Sexual Health and STDs
 We perform [sexually transmitted disease testing](/services/enfermedades-transmision-sexual) in complete confidentiality. Many STDs cause no symptoms — getting tested is the only way to know.

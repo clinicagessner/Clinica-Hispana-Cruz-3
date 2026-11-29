@@ -56,7 +56,7 @@ El [electrocardiograma](/services/electrocardiograma) evalúa el ritmo y la acti
 Diagnóstico y [control de condiciones crónicas](/services/condiciones-cronicas) con seguimiento continuo, ajuste de medicamentos y orientación sobre alimentación, todo en español.
 
 ### Infecciones Urinarias
-Ardor al orinar, urgencia frecuente o molestias pueden indicar una infección. Con el examen de orina en la clínica y, si hay infección, sale el mismo día con su receta enviada a su farmacia: así funciona el [tratamiento de infecciones urinarias](/services/infecciones-urinarias) para hombres que no pueden faltar otra jornada al trabajo.
+Ardor al orinar, urgencia frecuente o molestias pueden indicar una infección. Con el examen de orina en la clínica y, si hay infección, sale con su receta electrónica enviada a su farmacia: así funciona el [tratamiento de infecciones urinarias](/services/infecciones-urinarias) para hombres que no pueden faltar otra jornada al trabajo.
 
 ### Salud Sexual e ITS
 Realizamos [pruebas de enfermedades de transmisión sexual](/services/enfermedades-transmision-sexual) de forma completamente confidencial. Muchas ITS no dan síntomas — hacerse la prueba es la única forma de saber.

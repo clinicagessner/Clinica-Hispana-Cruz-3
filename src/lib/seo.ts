@@ -70,11 +70,11 @@ export const SERVICE_META: Record<string, Partial<Record<"es" | "en", { title?: 
   "examen-dot": {
     "es": {
       "title": "Exámenes Médicos DOT en Houston: Examen Físico CDL | Cruz #3",
-      "description": "Exámenes médicos DOT para conductores CDL en Houston, TX: examen físico sin cita, en español, con certificado el mismo día y precios accesibles."
+      "description": "Exámenes médicos DOT para conductores CDL en Houston, TX: examen físico sin cita, en español, con certificado médico DOT si apruebas y precios accesibles."
     },
     "en": {
       "title": "DOT Medical Exams in Houston: CDL Physical Exam | Cruz #3",
-      "description": "DOT physical and CDL medical exam for truck drivers in Houston, TX: walk in, care in Spanish, same-day certificate and affordable pricing."
+      "description": "DOT physical and CDL medical exam for truck drivers in Houston, TX: walk in, care in Spanish, DOT medical certificate if you pass, and affordable pricing."
     }
   },
   "examenes-sangre": {

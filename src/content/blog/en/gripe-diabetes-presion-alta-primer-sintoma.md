@@ -62,7 +62,7 @@ Many patients from Meyerland and Braeswood tell us they waited "to see if it wou
 
 ## What happens when you get to the clinic
 
-Your visit at Cruz #3 usually starts with a [rapid flu and COVID test](/services/enfermedades-respiratorias); the answer is back in minutes, while you are still in the exam room. With that result and your history, the medical team checks your breathing, blood pressure and glucose on the spot and decides on treatment. If you already follow up with us in our [diabetes, blood pressure and cholesterol program](/services/condiciones-cronicas), your earlier readings are on file, which helps show whether something is off from your usual numbers.
+Your visit at Cruz #3 usually starts with a [rapid flu and COVID test](/services/enfermedades-respiratorias). With that result and your history, the medical team checks your breathing, blood pressure and glucose on the spot and decides on treatment. If you already follow up with us in our [diabetes, blood pressure and cholesterol program](/services/condiciones-cronicas), your earlier readings are on file, which helps show whether something is off from your usual numbers.
 
 If you need medication, we send the prescription electronically to the pharmacy you choose near home, so you can pick it up when it suits you and get back to resting. If your evaluation calls for it, we can also draw a sample at our [blood testing lab](/services/examenes-sangre).
 
