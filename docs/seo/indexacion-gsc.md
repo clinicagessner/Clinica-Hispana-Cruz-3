@@ -8,7 +8,7 @@ Propiedad: `https://www.clinicahispanacruz3.com/`, cuenta **clinicahcruz3@gmail.
 <!-- tandas:auto -->
 **Estado (actualizado 2026-11-29; URL Inspection API, datos ANTIGUOS del 2026-11-23: antiguos (2026-11-23): --sin-fetch):** 98 de 100 URLs del sitemap indexadas · 2 sin indexar (2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 10 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 7 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-08).
 <!-- /tandas:auto -->
@@ -18,17 +18,38 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz3.com  — cambiada 2026-11-29
 - [ ] https://www.clinicahispanacruz3.com/en  — cambiada 2026-11-29
 
-## Tanda 95
+## Tanda 96 — cambios del 2026-11-29 (limpieza §9)
+
+- [ ] https://www.clinicahispanacruz3.com/services/enfermedades-respiratorias  — cambiada 2026-11-29
+- [ ] https://www.clinicahispanacruz3.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-29
+- [ ] https://www.clinicahispanacruz3.com/services/prueba-embarazo  — cambiada 2026-11-29
+- [ ] https://www.clinicahispanacruz3.com/en/services/prueba-embarazo  — cambiada 2026-11-29
+- [ ] https://www.clinicahispanacruz3.com/services/infecciones-urinarias  — cambiada 2026-11-29
+- [ ] https://www.clinicahispanacruz3.com/en/services/infecciones-urinarias  — cambiada 2026-11-29
+- [ ] https://www.clinicahispanacruz3.com/services/prueba-strep  — cambiada 2026-11-29
+- [ ] https://www.clinicahispanacruz3.com/en/services/prueba-strep  — cambiada 2026-11-29
+- [ ] https://www.clinicahispanacruz3.com/services/examen-dot  — cambiada 2026-11-29
+- [ ] https://www.clinicahispanacruz3.com/en/services/examen-dot  — cambiada 2026-11-29
+
+## Tanda 97 — cambios del 2026-11-29 (limpieza §9)
+
+- [ ] https://www.clinicahispanacruz3.com/blog/diabetes-infecciones-urinarias-prevencion  — cambiada 2026-11-29
+- [ ] https://www.clinicahispanacruz3.com/en/blog/diabetes-infecciones-urinarias-prevencion  — cambiada 2026-11-29
+- [ ] https://www.clinicahispanacruz3.com/blog/gripe-diabetes-presion-alta-primer-sintoma  — cambiada 2026-11-29
+- [ ] https://www.clinicahispanacruz3.com/en/blog/gripe-diabetes-presion-alta-primer-sintoma  — cambiada 2026-11-29
+- [ ] https://www.clinicahispanacruz3.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-29
+- [ ] https://www.clinicahispanacruz3.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-29
+- [ ] https://www.clinicahispanacruz3.com/services  — cambiada 2026-11-29
+- [ ] https://www.clinicahispanacruz3.com/en/services  — cambiada 2026-11-29
+
+## Tanda 98
 
 - [ ] https://www.clinicahispanacruz3.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 24 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services  — cambiada 2026-10-09 · rastreada 2026-09-12 · indexada · 62 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/electrocardiograma  — cambiada 2026-10-09 · rastreada 2026-10-06 · indexada · pedida 2026-10-06 · 32 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · rastreada 2026-10-07 · indexada · 11 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/ultrasonido  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 8 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/blog  — cambiada 2026-10-09 · rastreada 2026-10-07 · indexada · pedida 2026-10-06 · 6 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/enfermedades-respiratorias  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 5 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-09 · rastreada 2026-09-15 · indexada · 4 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/prueba-strep  — cambiada 2026-10-09 · rastreada 2026-09-23 · indexada · 1 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/suturas-heridas  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 1 impr.
 
 ## Historial (tandas pedidas)
