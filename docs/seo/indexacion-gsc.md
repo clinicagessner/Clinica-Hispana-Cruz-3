@@ -13,16 +13,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-08).
 <!-- /tandas:auto -->
 
-## Tanda 92 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026  ✅ PEDIDA 29/11/2026
+## Tanda 94 — cambios del 2026-11-29 (X en el pie)
 
-- [x] https://www.clinicahispanacruz3.com/services/examenes-inmigracion  — cambiada 2026-11-27
-- [x] https://www.clinicahispanacruz3.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
-- [x] https://www.clinicahispanacruz3.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
-- [x] https://www.clinicahispanacruz3.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
-- [x] https://www.clinicahispanacruz3.com/  — cambiada 2026-11-27
-- [x] https://www.clinicahispanacruz3.com/en  — cambiada 2026-11-27
+- [ ] https://www.clinicahispanacruz3.com  — cambiada 2026-11-29
+- [ ] https://www.clinicahispanacruz3.com/en  — cambiada 2026-11-29
 
-## Tanda 93
+## Tanda 95
 
 - [ ] https://www.clinicahispanacruz3.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 24 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services  — cambiada 2026-10-09 · rastreada 2026-09-12 · indexada · 62 impr.
@@ -242,3 +238,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanacruz3.com/en/services/tiroides  — cambiada 2026-11-24
 - [x] https://www.clinicahispanacruz3.com/services/condiciones-cronicas  — cambiada 2026-11-24
 - [x] https://www.clinicahispanacruz3.com/en/services/condiciones-cronicas  — cambiada 2026-11-24
+
+## Tanda 92 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026  ✅ PEDIDA 29/11/2026
+
+- [x] https://www.clinicahispanacruz3.com/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz3.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz3.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz3.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz3.com/  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz3.com/en  — cambiada 2026-11-27
