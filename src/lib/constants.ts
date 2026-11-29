@@ -50,6 +50,7 @@ export const SOCIAL_LINKS: SocialLinks = {
   instagram: "https://www.instagram.com/clinicahispanacruz3/",
   youtube: "https://www.youtube.com/@ClinicaHispanaCruz3",
   tiktok: "https://www.tiktok.com/@clinica.hispana.c3",
+  x: "https://x.com/ClinicaCruz3",
   // Ficha de Google Business (URL canónica de Maps por CID; el enlace share.google no es estable)
   google: "https://maps.google.com/?cid=9954039248875417320",
   yelp: "https://www.yelp.com/biz/cl%C3%ADnica-hispana-cruz-3-houston-2",

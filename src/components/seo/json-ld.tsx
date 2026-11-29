@@ -106,6 +106,7 @@ export async function JsonLdMedicalClinic() {
           SOCIAL_LINKS.instagram,
           SOCIAL_LINKS.youtube,
           SOCIAL_LINKS.tiktok,
+          SOCIAL_LINKS.x,
           SOCIAL_LINKS.yelp,
         ].filter(Boolean),
         // Cruz (Airline Dr), Cruz 2, Cruz 3 y Cruz 4 comparten dueño; el sitio de Airline es el principal del grupo
