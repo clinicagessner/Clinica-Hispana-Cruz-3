@@ -52,6 +52,7 @@ export const SOCIAL_LINKS: SocialLinks = {
   tiktok: "https://www.tiktok.com/@clinica.hispana.c3",
   x: "https://x.com/ClinicaCruz3",
   pinterest: "https://www.pinterest.com/clinicahispanacruz3/",
+  nextdoor: "https://nextdoor.com/page/clinica-hispana-cruz-3-houston-tx/",
   // Ficha de Google Business (URL canónica de Maps por CID; el enlace share.google no es estable)
   google: "https://maps.google.com/?cid=9954039248875417320",
   yelp: "https://www.yelp.com/biz/cl%C3%ADnica-hispana-cruz-3-houston-2",

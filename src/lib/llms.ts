@@ -101,6 +101,7 @@ export function buildLlmsTxt(): string {
     ["LinkedIn", SOCIAL_LINKS.linkedin],
     ["X", SOCIAL_LINKS.x],
     ["Pinterest", SOCIAL_LINKS.pinterest],
+    ["Nextdoor", SOCIAL_LINKS.nextdoor],
     ["YouTube", SOCIAL_LINKS.youtube],
   ];
   for (const [label, url] of profiles) if (url) lines.push(`- [${label}](${url})`);
