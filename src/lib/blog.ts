@@ -67,6 +67,7 @@ export function getRelatedPosts(slug: string, locale: string = "es", limit: numb
 // ningún post queda con menos de 3 enlaces de contenido entrantes.
 export const POST_SERVICES: Record<string, string[]> = {
   "atencion-medica-sin-seguro-houston": ["condiciones-cronicas", "examen-fisico-escolar", "farmacia"],
+  "azucar-baja-hipoglucemia-senales-que-hacer": ["condiciones-cronicas", "examenes-sangre", "electrocardiograma"],
   "bienvenidos-clinica-hispana-cruz-3": ["suturas-heridas", "unas-encarnadas", "alergias", "curacion-heridas"],
   "diabetes-corazon-riesgo-cardiovascular": ["condiciones-cronicas", "electrocardiograma", "examenes-sangre"],
   "diabetes-infecciones-urinarias-prevencion": ["infecciones-urinarias", "condiciones-cronicas", "examenes-sangre"],
