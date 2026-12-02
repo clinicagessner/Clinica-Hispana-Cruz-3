@@ -6,13 +6,13 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz3.com/`, cuenta **clinicahcruz3@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-01; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 94 de 102 URLs del sitemap indexadas · 8 sin indexar (5 rastreada sin indexar · 2 sin datos · 1 otra).
+**Estado (actualizado 2026-12-02; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 94 de 102 URLs del sitemap indexadas · 8 sin indexar (5 rastreada sin indexar · 2 sin datos · 1 otra).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 6 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 94 — cambios del 2026-11-29 (X en el pie)  📨 ENVIADA 01/12/2026
+## Tanda 94 — cambios del 2026-11-29 (X en el pie)  📨 ENVIADA 02/12/2026
 
 - [ ] https://www.clinicahispanacruz3.com/blog/azucar-baja-hipoglucemia-senales-que-hacer  — cambiada 2026-12-01 (post del blog semanal)
 - [ ] https://www.clinicahispanacruz3.com/en/blog/azucar-baja-hipoglucemia-senales-que-hacer  — cambiada 2026-12-01 (post del blog semanal)
