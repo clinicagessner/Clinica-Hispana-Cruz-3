@@ -12,18 +12,18 @@ Propiedad: `https://www.clinicahispanacruz3.com/`, cuenta **clinicahcruz3@gmail.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 94 — cambios del 2026-11-29 (X en el pie)  📨 ENVIADA 03/12/2026
+## Tanda 94 — cambios del 2026-11-29 (X en el pie)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
 
-- [ ] https://www.clinicahispanacruz3.com/blog/azucar-baja-hipoglucemia-senales-que-hacer  — cambiada 2026-12-01 (post del blog semanal)
-- [ ] https://www.clinicahispanacruz3.com/en/blog/azucar-baja-hipoglucemia-senales-que-hacer  — cambiada 2026-12-01 (post del blog semanal)
-- [ ] https://www.clinicahispanacruz3.com/services/condiciones-cronicas  — cambiada 2026-12-01 (enlace al post nuevo del blog)
-- [ ] https://www.clinicahispanacruz3.com/en/services/condiciones-cronicas  — cambiada 2026-12-01 (enlace al post nuevo del blog)
-- [ ] https://www.clinicahispanacruz3.com/services/examenes-sangre  — cambiada 2026-12-01 (enlace al post nuevo del blog)
-- [ ] https://www.clinicahispanacruz3.com/en/services/examenes-sangre  — cambiada 2026-12-01 (enlace al post nuevo del blog)
-- [ ] https://www.clinicahispanacruz3.com/services/electrocardiograma  — cambiada 2026-12-01 (enlace al post nuevo del blog)
-- [ ] https://www.clinicahispanacruz3.com/en/services/electrocardiograma  — cambiada 2026-12-01 (enlace al post nuevo del blog)
-- [ ] https://www.clinicahispanacruz3.com  — cambiada 2026-11-29
-- [ ] https://www.clinicahispanacruz3.com/en  — cambiada 2026-11-29
+- [x] https://www.clinicahispanacruz3.com/blog/azucar-baja-hipoglucemia-senales-que-hacer  — cambiada 2026-12-01 (post del blog semanal)
+- [x] https://www.clinicahispanacruz3.com/en/blog/azucar-baja-hipoglucemia-senales-que-hacer  — cambiada 2026-12-01 (post del blog semanal)
+- [x] https://www.clinicahispanacruz3.com/services/condiciones-cronicas  — cambiada 2026-12-01 (enlace al post nuevo del blog)
+- [x] https://www.clinicahispanacruz3.com/en/services/condiciones-cronicas  — cambiada 2026-12-01 (enlace al post nuevo del blog)
+- [x] https://www.clinicahispanacruz3.com/services/examenes-sangre  — cambiada 2026-12-01 (enlace al post nuevo del blog)
+- [x] https://www.clinicahispanacruz3.com/en/services/examenes-sangre  — cambiada 2026-12-01 (enlace al post nuevo del blog)
+- [x] https://www.clinicahispanacruz3.com/services/electrocardiograma  — cambiada 2026-12-01 (enlace al post nuevo del blog)
+- [x] https://www.clinicahispanacruz3.com/en/services/electrocardiograma  — cambiada 2026-12-01 (enlace al post nuevo del blog)
+- [x] https://www.clinicahispanacruz3.com  — cambiada 2026-11-29
+- [x] https://www.clinicahispanacruz3.com/en  — cambiada 2026-11-29
 
 ## Tanda 96 — cambios del 2026-11-29 (limpieza §9)
 
