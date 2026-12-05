@@ -6,27 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz3.com/`, cuenta **clinicahcruz3@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-04; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 94 de 102 URLs del sitemap indexadas · 8 sin indexar (5 rastreada sin indexar · 2 sin datos · 1 otra).
+**Estado (actualizado 2026-12-05; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 94 de 102 URLs del sitemap indexadas · 8 sin indexar (5 rastreada sin indexar · 2 sin datos · 1 otra).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 6 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 96 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
-
-- [x] https://www.clinicahispanacruz3.com/services/examen-dot  — cambiada 2026-11-29
-- [x] https://www.clinicahispanacruz3.com/en/services/examen-dot  — cambiada 2026-11-29
-- [x] https://www.clinicahispanacruz3.com/blog/diabetes-infecciones-urinarias-prevencion  — cambiada 2026-11-29
-- [x] https://www.clinicahispanacruz3.com/en/blog/diabetes-infecciones-urinarias-prevencion  — cambiada 2026-11-29
-- [x] https://www.clinicahispanacruz3.com/blog/gripe-diabetes-presion-alta-primer-sintoma  — cambiada 2026-11-29
-- [x] https://www.clinicahispanacruz3.com/en/blog/gripe-diabetes-presion-alta-primer-sintoma  — cambiada 2026-11-29
-- [x] https://www.clinicahispanacruz3.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-29
-- [x] https://www.clinicahispanacruz3.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-29
-- [x] https://www.clinicahispanacruz3.com/services  — cambiada 2026-11-29
-- [x] https://www.clinicahispanacruz3.com/en/services  — cambiada 2026-11-29
-
-## Tanda 99 — cambios del 2026-12-01 (devueltas de la tanda de hoy por el post del blog semanal)
+## Tanda 99 — cambios del 2026-12-01 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 05/12/2026
 
 - [ ] https://www.clinicahispanacruz3.com/services/enfermedades-respiratorias  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanacruz3.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-01
@@ -36,9 +23,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz3.com/en/services/infecciones-urinarias  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanacruz3.com/services/prueba-strep  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanacruz3.com/en/services/prueba-strep  — cambiada 2026-12-01
-
-## Tanda 101 — cambios del 2026-12-05 (devueltas por error de GSC el 04/12)
-
 - [ ] https://www.clinicahispanacruz3.com/en/blog/gripe-diabetes-presion-alta-primer-sintoma  — cambiada 2026-12-05
 - [ ] https://www.clinicahispanacruz3.com/services  — cambiada 2026-12-05
 
@@ -281,3 +265,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanacruz3.com/en/services/electrocardiograma  — cambiada 2026-12-01 (enlace al post nuevo del blog)
 - [x] https://www.clinicahispanacruz3.com  — cambiada 2026-11-29
 - [x] https://www.clinicahispanacruz3.com/en  — cambiada 2026-11-29
+
+## Tanda 96 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
+
+- [x] https://www.clinicahispanacruz3.com/services/examen-dot  — cambiada 2026-11-29
+- [x] https://www.clinicahispanacruz3.com/en/services/examen-dot  — cambiada 2026-11-29
+- [x] https://www.clinicahispanacruz3.com/blog/diabetes-infecciones-urinarias-prevencion  — cambiada 2026-11-29
+- [x] https://www.clinicahispanacruz3.com/en/blog/diabetes-infecciones-urinarias-prevencion  — cambiada 2026-11-29
+- [x] https://www.clinicahispanacruz3.com/blog/gripe-diabetes-presion-alta-primer-sintoma  — cambiada 2026-11-29
+- [x] https://www.clinicahispanacruz3.com/en/blog/gripe-diabetes-presion-alta-primer-sintoma  — cambiada 2026-11-29
+- [x] https://www.clinicahispanacruz3.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-29
+- [x] https://www.clinicahispanacruz3.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-29
+- [x] https://www.clinicahispanacruz3.com/services  — cambiada 2026-11-29
+- [x] https://www.clinicahispanacruz3.com/en/services  — cambiada 2026-11-29
