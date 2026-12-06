@@ -78,7 +78,11 @@ export const SERVICE_META: Record<string, Partial<Record<"es" | "en", { title?: 
     }
   },
   "examenes-sangre": {
-    "es": { "title": "Exámenes y Análisis de Sangre en Houston | Cruz #3" },
+    // Análisis diario 2026-12-06: «análisis/exámenes de sangre cerca de mi» (152 impr., pos. 20-25) y el anuncio «Examen de Sangre Cerca de Mi».
+    "es": {
+      "title": "Exámenes de Sangre Cerca de Mí: Laboratorio en Houston | Cruz #3",
+      "description": "Exámenes y análisis de sangre cerca de ti en el suroeste de Houston: biometría, glucosa, colesterol, tiroides, A1C y más. Laboratorio en español, sin cita y sin seguro."
+    },
     "en": { "title": "Blood Tests and Lab Work in Houston | Cruz #3" }
   },
   // 2026-11-03: promoción del flyer (50%, $149). Análisis diario 2026-11-02: "sueros vitaminados houston" (pos. 19) y 608 impr. sin clics.
