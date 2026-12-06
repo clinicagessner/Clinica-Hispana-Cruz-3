@@ -13,7 +13,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 99 — cambios del 2026-12-01 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 05/12/2026
+## Tanda 99 — cambios del 2026-12-01 (devueltas de la tanda de hoy por el post del blog semanal)
 
 - [ ] https://www.clinicahispanacruz3.com/services/enfermedades-respiratorias  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanacruz3.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-01
@@ -25,6 +25,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz3.com/en/services/prueba-strep  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanacruz3.com/en/blog/gripe-diabetes-presion-alta-primer-sintoma  — cambiada 2026-12-05
 - [ ] https://www.clinicahispanacruz3.com/services  — cambiada 2026-12-05
+
+## Tanda 101 — cambios del 2026-12-06 (tiroides y EKG: fórmula de referencia al especialista)  📨 ENVIADA 06/12/2026
+
+- [ ] https://www.clinicahispanacruz3.com/services/tiroides  — cambiada 2026-12-06
+- [ ] https://www.clinicahispanacruz3.com/en/services/tiroides  — cambiada 2026-12-06
+- [ ] https://www.clinicahispanacruz3.com/services/electrocardiograma  — cambiada 2026-12-06
+- [ ] https://www.clinicahispanacruz3.com/en/services/electrocardiograma  — cambiada 2026-12-06
 
 ## Tanda 100
 
