@@ -6,14 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz3.com/`, cuenta **clinicahcruz3@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-06; URL Inspection API, datos de hoy 2026-12-06):** 97 de 102 URLs del sitemap indexadas · 5 sin indexar (5 rastreada sin indexar).
+**Estado (actualizado 2026-12-07; URL Inspection API, datos de hoy 2026-12-07):** 97 de 102 URLs del sitemap indexadas · 5 sin indexar (5 rastreada sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 7 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 99 — cambios del 2026-12-01 (devueltas de la tanda de hoy por el post del blog semanal)
+## Tanda 99 — cambios del 2026-12-01 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 07/12/2026
 
 - [ ] https://www.clinicahispanacruz3.com/services/enfermedades-respiratorias  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanacruz3.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-01
@@ -26,22 +26,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz3.com/en/blog/gripe-diabetes-presion-alta-primer-sintoma  — cambiada 2026-12-05
 - [ ] https://www.clinicahispanacruz3.com/services  — cambiada 2026-12-05
 
-## Tanda 101 — cambios del 2026-12-06 (tiroides y EKG: fórmula de referencia al especialista; título de exámenes de sangre)  📨 ENVIADA 06/12/2026  ✅ PEDIDA 06/12/2026
-
-- [x] https://www.clinicahispanacruz3.com/services/examenes-sangre  — cambiada 2026-12-06 (título y meta)
-- [x] https://www.clinicahispanacruz3.com/services/tiroides  — cambiada 2026-12-06
-- [x] https://www.clinicahispanacruz3.com/en/services/tiroides  — cambiada 2026-12-06
-- [x] https://www.clinicahispanacruz3.com/services/electrocardiograma  — cambiada 2026-12-06
-- [x] https://www.clinicahispanacruz3.com/en/services/electrocardiograma  — cambiada 2026-12-06
-
 ## Tanda 102
 
-- [ ] https://www.clinicahispanacruz3.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · rastreada 2026-07-21 · rastreada sin indexar · 1 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/ultrasonido  — cambiada 2026-10-09 · rastreada 2026-07-21 · rastreada sin indexar · 2 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · rastreada 2026-10-07 · indexada · 1 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/examenes-sangre  — cambiada 2026-12-06 · rastreada 2026-11-13 · indexada · pedida 2026-12-03 · 1 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/blog  — cambiada 2026-10-09 · rastreada 2026-10-07 · indexada · pedida 2026-10-06 · 0 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-09 · rastreada 2026-09-15 · indexada · 0 impr.
+- [ ] https://www.clinicahispanacruz3.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · rastreada 2026-07-21 · rastreada sin indexar · 20 impr.
+- [ ] https://www.clinicahispanacruz3.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · rastreada 2026-10-07 · indexada · 10 impr.
+- [ ] https://www.clinicahispanacruz3.com/en/services/ultrasonido  — cambiada 2026-10-09 · rastreada 2026-07-21 · rastreada sin indexar · 9 impr.
+- [ ] https://www.clinicahispanacruz3.com/en/blog  — cambiada 2026-10-09 · rastreada 2026-10-07 · indexada · pedida 2026-10-06 · 6 impr.
+- [ ] https://www.clinicahispanacruz3.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-09 · rastreada 2026-09-15 · indexada · 4 impr.
+- [ ] https://www.clinicahispanacruz3.com/en/services/examenes-sangre  — cambiada 2026-12-06 · rastreada 2026-11-13 · indexada · pedida 2026-12-03 · 3 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/suturas-heridas  — cambiada 2026-10-09 · rastreada 2026-07-21 · rastreada sin indexar · 0 impr.
 
 ## Historial (tandas pedidas)
@@ -286,3 +278,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanacruz3.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-11-29
 - [x] https://www.clinicahispanacruz3.com/services  — cambiada 2026-11-29
 - [x] https://www.clinicahispanacruz3.com/en/services  — cambiada 2026-11-29
+
+## Tanda 101 — cambios del 2026-12-06 (tiroides y EKG: fórmula de referencia al especialista; título de exámenes de sangre)  📨 ENVIADA 06/12/2026  ✅ PEDIDA 06/12/2026
+
+- [x] https://www.clinicahispanacruz3.com/services/examenes-sangre  — cambiada 2026-12-06 (título y meta)
+- [x] https://www.clinicahispanacruz3.com/services/tiroides  — cambiada 2026-12-06
+- [x] https://www.clinicahispanacruz3.com/en/services/tiroides  — cambiada 2026-12-06
+- [x] https://www.clinicahispanacruz3.com/services/electrocardiograma  — cambiada 2026-12-06
+- [x] https://www.clinicahispanacruz3.com/en/services/electrocardiograma  — cambiada 2026-12-06
