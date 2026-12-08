@@ -15,25 +15,34 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 99 — cambios del 2026-12-01 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 08/12/2026
 
+- [ ] https://www.clinicahispanacruz3.com/blog/gastritis-acidez-fiestas-cuando-consultar  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [ ] https://www.clinicahispanacruz3.com/en/blog/gastritis-acidez-fiestas-cuando-consultar  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [ ] https://www.clinicahispanacruz3.com/services/examen-heces  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [ ] https://www.clinicahispanacruz3.com/en/services/examen-heces  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [ ] https://www.clinicahispanacruz3.com/services/examenes-sangre  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [ ] https://www.clinicahispanacruz3.com/en/services/examenes-sangre  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [ ] https://www.clinicahispanacruz3.com/services/ultrasonido  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [ ] https://www.clinicahispanacruz3.com/en/services/ultrasonido  — cambiada 2026-12-08 (post nuevo del blog semanal)
 - [ ] https://www.clinicahispanacruz3.com/services/enfermedades-respiratorias  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanacruz3.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanacruz3.com/services/prueba-embarazo  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanacruz3.com/en/services/prueba-embarazo  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanacruz3.com/services/infecciones-urinarias  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanacruz3.com/en/services/infecciones-urinarias  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanacruz3.com/services/prueba-strep  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanacruz3.com/en/services/prueba-strep  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanacruz3.com/en/blog/gripe-diabetes-presion-alta-primer-sintoma  — cambiada 2026-12-05
-- [ ] https://www.clinicahispanacruz3.com/services  — cambiada 2026-12-05
+
+## Tanda 103 — cambios del 2026-12-08 (devueltas de la tanda de hoy por el post del blog semanal)
+
+- [ ] https://www.clinicahispanacruz3.com/services/prueba-embarazo  — cambiada 2026-12-08
+- [ ] https://www.clinicahispanacruz3.com/en/services/prueba-embarazo  — cambiada 2026-12-08
+- [ ] https://www.clinicahispanacruz3.com/services/infecciones-urinarias  — cambiada 2026-12-08
+- [ ] https://www.clinicahispanacruz3.com/en/services/infecciones-urinarias  — cambiada 2026-12-08
+- [ ] https://www.clinicahispanacruz3.com/services/prueba-strep  — cambiada 2026-12-08
+- [ ] https://www.clinicahispanacruz3.com/en/services/prueba-strep  — cambiada 2026-12-08
+- [ ] https://www.clinicahispanacruz3.com/en/blog/gripe-diabetes-presion-alta-primer-sintoma  — cambiada 2026-12-08
+- [ ] https://www.clinicahispanacruz3.com/services  — cambiada 2026-12-08
 
 ## Tanda 102
 
 - [ ] https://www.clinicahispanacruz3.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · rastreada 2026-07-21 · rastreada sin indexar · 20 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · rastreada 2026-10-07 · indexada · 10 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/ultrasonido  — cambiada 2026-10-09 · rastreada 2026-07-21 · rastreada sin indexar · 9 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/blog  — cambiada 2026-10-09 · rastreada 2026-10-07 · indexada · pedida 2026-10-06 · 6 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-09 · rastreada 2026-09-15 · indexada · 4 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/examenes-sangre  — cambiada 2026-12-06 · rastreada 2026-11-13 · indexada · pedida 2026-12-03 · 3 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/suturas-heridas  — cambiada 2026-10-09 · rastreada 2026-07-21 · rastreada sin indexar · 0 impr.
 
 ## Historial (tandas pedidas)
