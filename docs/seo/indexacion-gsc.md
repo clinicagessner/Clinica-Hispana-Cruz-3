@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 1 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 99 — cambios del 2026-12-01 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 08/12/2026
+## Tanda 99 — cambios del 2026-12-01 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 08/12/2026  ✅ PEDIDA 08/12/2026
 
-- [ ] https://www.clinicahispanacruz3.com/blog/gastritis-acidez-fiestas-cuando-consultar  — cambiada 2026-12-08 (post nuevo del blog semanal)
-- [ ] https://www.clinicahispanacruz3.com/en/blog/gastritis-acidez-fiestas-cuando-consultar  — cambiada 2026-12-08 (post nuevo del blog semanal)
-- [ ] https://www.clinicahispanacruz3.com/services/examen-heces  — cambiada 2026-12-08 (post nuevo del blog semanal)
-- [ ] https://www.clinicahispanacruz3.com/en/services/examen-heces  — cambiada 2026-12-08 (post nuevo del blog semanal)
-- [ ] https://www.clinicahispanacruz3.com/services/examenes-sangre  — cambiada 2026-12-08 (post nuevo del blog semanal)
-- [ ] https://www.clinicahispanacruz3.com/en/services/examenes-sangre  — cambiada 2026-12-08 (post nuevo del blog semanal)
-- [ ] https://www.clinicahispanacruz3.com/services/ultrasonido  — cambiada 2026-12-08 (post nuevo del blog semanal)
-- [ ] https://www.clinicahispanacruz3.com/en/services/ultrasonido  — cambiada 2026-12-08 (post nuevo del blog semanal)
-- [ ] https://www.clinicahispanacruz3.com/services/enfermedades-respiratorias  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanacruz3.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-01
+- [x] https://www.clinicahispanacruz3.com/blog/gastritis-acidez-fiestas-cuando-consultar  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [x] https://www.clinicahispanacruz3.com/en/blog/gastritis-acidez-fiestas-cuando-consultar  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [x] https://www.clinicahispanacruz3.com/services/examen-heces  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [x] https://www.clinicahispanacruz3.com/en/services/examen-heces  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [x] https://www.clinicahispanacruz3.com/services/examenes-sangre  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [x] https://www.clinicahispanacruz3.com/en/services/examenes-sangre  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [x] https://www.clinicahispanacruz3.com/services/ultrasonido  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [x] https://www.clinicahispanacruz3.com/en/services/ultrasonido  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [x] https://www.clinicahispanacruz3.com/services/enfermedades-respiratorias  — cambiada 2026-12-01
+- [x] https://www.clinicahispanacruz3.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-01
 
 ## Tanda 103 — cambios del 2026-12-08 (devueltas de la tanda de hoy por el post del blog semanal)
 
