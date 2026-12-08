@@ -68,6 +68,7 @@ export function getRelatedPosts(slug: string, locale: string = "es", limit: numb
 export const POST_SERVICES: Record<string, string[]> = {
   "atencion-medica-sin-seguro-houston": ["condiciones-cronicas", "examen-fisico-escolar", "farmacia"],
   "azucar-baja-hipoglucemia-senales-que-hacer": ["condiciones-cronicas", "examenes-sangre", "electrocardiograma"],
+  "gastritis-acidez-fiestas-cuando-consultar": ["examen-heces", "examenes-sangre", "ultrasonido"],
   "bienvenidos-clinica-hispana-cruz-3": ["suturas-heridas", "unas-encarnadas", "alergias", "curacion-heridas"],
   "diabetes-corazon-riesgo-cardiovascular": ["condiciones-cronicas", "electrocardiograma", "examenes-sangre"],
   "diabetes-infecciones-urinarias-prevencion": ["infecciones-urinarias", "condiciones-cronicas", "examenes-sangre"],
