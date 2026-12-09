@@ -13,16 +13,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 103 — cambios del 2026-12-08 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 09/12/2026
+## Tanda 103 — cambios del 2026-12-08 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 09/12/2026  ✅ PEDIDA 09/12/2026
 
-- [ ] https://www.clinicahispanacruz3.com/services/prueba-embarazo  — cambiada 2026-12-08
-- [ ] https://www.clinicahispanacruz3.com/en/services/prueba-embarazo  — cambiada 2026-12-08
-- [ ] https://www.clinicahispanacruz3.com/services/infecciones-urinarias  — cambiada 2026-12-08
-- [ ] https://www.clinicahispanacruz3.com/en/services/infecciones-urinarias  — cambiada 2026-12-08
-- [ ] https://www.clinicahispanacruz3.com/services/prueba-strep  — cambiada 2026-12-08
-- [ ] https://www.clinicahispanacruz3.com/en/services/prueba-strep  — cambiada 2026-12-08
-- [ ] https://www.clinicahispanacruz3.com/en/blog/gripe-diabetes-presion-alta-primer-sintoma  — cambiada 2026-12-08
-- [ ] https://www.clinicahispanacruz3.com/services  — cambiada 2026-12-08
+- [x] https://www.clinicahispanacruz3.com/services/prueba-embarazo  — cambiada 2026-12-08
+- [x] https://www.clinicahispanacruz3.com/en/services/prueba-embarazo  — cambiada 2026-12-08
+- [x] https://www.clinicahispanacruz3.com/services/infecciones-urinarias  — cambiada 2026-12-08
+- [x] https://www.clinicahispanacruz3.com/en/services/infecciones-urinarias  — cambiada 2026-12-08
+- [x] https://www.clinicahispanacruz3.com/services/prueba-strep  — cambiada 2026-12-08
+- [x] https://www.clinicahispanacruz3.com/en/services/prueba-strep  — cambiada 2026-12-08
+- [x] https://www.clinicahispanacruz3.com/en/blog/gripe-diabetes-presion-alta-primer-sintoma  — cambiada 2026-12-08
+- [x] https://www.clinicahispanacruz3.com/services  — cambiada 2026-12-08
 
 ## Tanda 104
 
