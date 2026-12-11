@@ -13,14 +13,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 8 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 105 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026
+## Tanda 105 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
 
-- [ ] https://www.clinicahispanacruz3.com/  — cambiada 2026-12-11
-- [ ] https://www.clinicahispanacruz3.com/en  — cambiada 2026-12-11
-- [ ] https://www.clinicahispanacruz3.com/promociones  — cambiada 2026-12-11
-- [ ] https://www.clinicahispanacruz3.com/en/promociones  — cambiada 2026-12-11
-- [ ] https://www.clinicahispanacruz3.com/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-21 · indexada · pedida 2026-10-16 · 137 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-24 · indexada · pedida 2026-10-16 · 12 impr.
+- [x] https://www.clinicahispanacruz3.com/  — cambiada 2026-12-11
+- [x] https://www.clinicahispanacruz3.com/en  — cambiada 2026-12-11
+- [x] https://www.clinicahispanacruz3.com/promociones  — cambiada 2026-12-11
+- [x] https://www.clinicahispanacruz3.com/en/promociones  — cambiada 2026-12-11
+- [x] https://www.clinicahispanacruz3.com/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-21 · indexada · pedida 2026-10-16 · 137 impr.
+- [x] https://www.clinicahispanacruz3.com/en/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-24 · indexada · pedida 2026-10-16 · 12 impr.
 
 ## Tanda 106
 
