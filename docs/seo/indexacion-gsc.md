@@ -13,17 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 8 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 105 — cambios del 2026-12-11 (promo chequeos en familia)
+## Tanda 105 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026
 
 - [ ] https://www.clinicahispanacruz3.com/  — cambiada 2026-12-11
 - [ ] https://www.clinicahispanacruz3.com/en  — cambiada 2026-12-11
 - [ ] https://www.clinicahispanacruz3.com/promociones  — cambiada 2026-12-11
 - [ ] https://www.clinicahispanacruz3.com/en/promociones  — cambiada 2026-12-11
+- [ ] https://www.clinicahispanacruz3.com/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-21 · indexada · pedida 2026-10-16 · 137 impr.
+- [ ] https://www.clinicahispanacruz3.com/en/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-24 · indexada · pedida 2026-10-16 · 12 impr.
 
 ## Tanda 106
 
 - [ ] https://www.clinicahispanacruz3.com/services/examen-alcohol-drogas  — cambiada 2026-10-09 · rastreada 2026-08-26 · indexada · 238 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-21 · indexada · pedida 2026-10-16 · 137 impr.
 - [ ] https://www.clinicahispanacruz3.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-09 · rastreada 2026-09-11 · indexada · 116 impr.
 - [ ] https://www.clinicahispanacruz3.com/services/extraccion-implantes  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 27 impr.
 - [ ] https://www.clinicahispanacruz3.com/services/unas-encarnadas  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 17 impr.
@@ -35,7 +36,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 107
 
-- [ ] https://www.clinicahispanacruz3.com/en/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-24 · indexada · pedida 2026-10-16 · 12 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/unas-encarnadas  — cambiada 2026-10-09 · rastreada 2026-09-28 · indexada · 10 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 9 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/prueba-tuberculosis  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 5 impr.
