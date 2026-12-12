@@ -6,63 +6,20 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz3.com/`, cuenta **clinicahcruz3@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-11; URL Inspection API, datos ANTIGUOS del 2026-10-01: antiguos (2026-10-01): --sin-fetch):** 84 de 104 URLs del sitemap indexadas · 20 sin indexar (20 sin datos).
+**Estado (actualizado 2026-12-12; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 97 de 104 URLs del sitemap indexadas · 7 sin indexar (5 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 20 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 12 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 5 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-8 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
+5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
-
-## Tanda 105 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
-
-- [x] https://www.clinicahispanacruz3.com/  — cambiada 2026-12-11
-- [x] https://www.clinicahispanacruz3.com/en  — cambiada 2026-12-11
-- [x] https://www.clinicahispanacruz3.com/promociones  — cambiada 2026-12-11
-- [x] https://www.clinicahispanacruz3.com/en/promociones  — cambiada 2026-12-11
-- [x] https://www.clinicahispanacruz3.com/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-21 · indexada · pedida 2026-10-16 · 137 impr.
-- [x] https://www.clinicahispanacruz3.com/en/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-24 · indexada · pedida 2026-10-16 · 12 impr.
 
 ## Tanda 106
 
-- [ ] https://www.clinicahispanacruz3.com/services/examen-alcohol-drogas  — cambiada 2026-10-09 · rastreada 2026-08-26 · indexada · 238 impr.
-- [ ] https://www.clinicahispanacruz3.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-09 · rastreada 2026-09-11 · indexada · 116 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/extraccion-implantes  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 27 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/unas-encarnadas  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 17 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/cirugias-menores  — cambiada 2026-10-09 · rastreada 2026-09-23 · indexada · 12 impr.
-- [ ] https://www.clinicahispanacruz3.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 8 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/suturas-heridas  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 3 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 16 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/cirugias-menores  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 15 impr.
-
-## Tanda 107
-
-- [ ] https://www.clinicahispanacruz3.com/en/services/unas-encarnadas  — cambiada 2026-10-09 · rastreada 2026-09-28 · indexada · 10 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 9 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/prueba-tuberculosis  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 5 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/examen-alcohol-drogas  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 4 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/anticonceptivos  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 3 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-09 · rastreada 2026-09-15 · indexada · 2 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/extraccion-implantes  — cambiada 2026-10-09 · rastreada 2026-09-22 · indexada · 1 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/suturas-heridas  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 1 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/blog  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · pedida 2026-10-06 · 0 impr.
-
-## Tanda 108
-
-- [ ] https://www.clinicahispanacruz3.com/blog/cansancio-animo-bajo-deseo-hombre  — cambiada 2026-11-24 · sin datos de inspección · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.clinicahispanacruz3.com/blog/chequeo-adolescente-peso-presion-vacunas  — cambiada 2026-11-03 · sin datos de inspección · pedida 2026-11-03 · 0 impr.
-- [ ] https://www.clinicahispanacruz3.com/blog/diabetes-corazon-riesgo-cardiovascular  — cambiada 2026-10-27 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
-- [ ] https://www.clinicahispanacruz3.com/blog/picaduras-insectos-aranas-infeccion  — cambiada 2026-11-10 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
-- [ ] https://www.clinicahispanacruz3.com/blog/picazon-flujo-vaginal-hongos-causas  — cambiada 2026-11-17 · sin datos de inspección · pedida 2026-11-17 · 0 impr.
-- [ ] https://www.clinicahispanacruz3.com/blog/ultrasonido-tiroides-bulto-cuello-houston  — cambiada 2026-10-20 · sin datos de inspección · pedida 2026-10-21 · 0 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/blog/cansancio-animo-bajo-deseo-hombre  — cambiada 2026-11-24 · sin datos de inspección · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/blog/chequeo-adolescente-peso-presion-vacunas  — cambiada 2026-11-03 · sin datos de inspección · pedida 2026-11-03 · 0 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/blog/diabetes-corazon-riesgo-cardiovascular  — cambiada 2026-10-27 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/blog/picaduras-insectos-aranas-infeccion  — cambiada 2026-11-10 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
-
-## Tanda 109
-
-- [ ] https://www.clinicahispanacruz3.com/en/blog/picazon-flujo-vaginal-hongos-causas  — cambiada 2026-11-17 · sin datos de inspección · pedida 2026-11-17 · 0 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/blog/ultrasonido-tiroides-bulto-cuello-houston  — cambiada 2026-10-20 · sin datos de inspección · pedida 2026-10-21 · 0 impr.
+- [ ] https://www.clinicahispanacruz3.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · rastreada 2026-07-21 · rastreada sin indexar · 20 impr.
+- [ ] https://www.clinicahispanacruz3.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · rastreada 2026-10-07 · indexada · 10 impr.
+- [ ] https://www.clinicahispanacruz3.com/en/blog  — cambiada 2026-10-09 · rastreada 2026-10-07 · indexada · pedida 2026-10-06 · 6 impr.
+- [ ] https://www.clinicahispanacruz3.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-09 · rastreada 2026-09-15 · indexada · 4 impr.
+- [ ] https://www.clinicahispanacruz3.com/en/services/suturas-heridas  — cambiada 2026-10-09 · rastreada 2026-07-21 · rastreada sin indexar · 0 impr.
 
 ## Historial (tandas pedidas)
 
@@ -338,3 +295,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanacruz3.com/en/services/prueba-strep  — cambiada 2026-12-08
 - [x] https://www.clinicahispanacruz3.com/en/blog/gripe-diabetes-presion-alta-primer-sintoma  — cambiada 2026-12-08
 - [x] https://www.clinicahispanacruz3.com/services  — cambiada 2026-12-08
+
+## Tanda 105 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
+
+- [x] https://www.clinicahispanacruz3.com/  — cambiada 2026-12-11
+- [x] https://www.clinicahispanacruz3.com/en  — cambiada 2026-12-11
+- [x] https://www.clinicahispanacruz3.com/promociones  — cambiada 2026-12-11
+- [x] https://www.clinicahispanacruz3.com/en/promociones  — cambiada 2026-12-11
+- [x] https://www.clinicahispanacruz3.com/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-21 · indexada · pedida 2026-10-16 · 137 impr.
+- [x] https://www.clinicahispanacruz3.com/en/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-24 · indexada · pedida 2026-10-16 · 12 impr.
