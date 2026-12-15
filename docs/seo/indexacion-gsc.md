@@ -13,13 +13,23 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
+## Tanda 107 — cambios del 2026-12-15 (post del blog semanal)  📨 ENVIADA 15/12/2026
+
+- [ ] https://www.clinicahispanacruz3.com/blog/cortada-necesita-puntos-casa-trabajo  — cambiada 2026-12-15
+- [ ] https://www.clinicahispanacruz3.com/en/blog/cortada-necesita-puntos-casa-trabajo  — cambiada 2026-12-15
+- [ ] https://www.clinicahispanacruz3.com/services/suturas-heridas  — cambiada 2026-12-15
+- [ ] https://www.clinicahispanacruz3.com/en/services/suturas-heridas  — cambiada 2026-12-15
+- [ ] https://www.clinicahispanacruz3.com/services/curacion-heridas  — cambiada 2026-12-15
+- [ ] https://www.clinicahispanacruz3.com/en/services/curacion-heridas  — cambiada 2026-12-15
+- [ ] https://www.clinicahispanacruz3.com/services/vacunas  — cambiada 2026-12-15
+- [ ] https://www.clinicahispanacruz3.com/en/services/vacunas  — cambiada 2026-12-15
+
 ## Tanda 106
 
 - [ ] https://www.clinicahispanacruz3.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · desconocida · 19 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · rastreada 2026-10-07 · indexada · 8 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/blog  — cambiada 2026-10-09 · rastreada 2026-10-07 · indexada · pedida 2026-10-06 · 6 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-09 · rastreada 2026-09-15 · indexada · 4 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/suturas-heridas  — cambiada 2026-10-09 · rastreada 2026-07-21 · rastreada sin indexar · 0 impr.
 
 ## Historial (tandas pedidas)
 
