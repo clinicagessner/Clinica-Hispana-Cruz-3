@@ -13,16 +13,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 107 — cambios del 2026-12-15 (post del blog semanal)  📨 ENVIADA 15/12/2026
+## Tanda 107 — cambios del 2026-12-15 (post del blog semanal)  📨 ENVIADA 15/12/2026  ✅ PEDIDA 15/12/2026
 
-- [ ] https://www.clinicahispanacruz3.com/blog/cortada-necesita-puntos-casa-trabajo  — cambiada 2026-12-15
-- [ ] https://www.clinicahispanacruz3.com/en/blog/cortada-necesita-puntos-casa-trabajo  — cambiada 2026-12-15
-- [ ] https://www.clinicahispanacruz3.com/services/suturas-heridas  — cambiada 2026-12-15
-- [ ] https://www.clinicahispanacruz3.com/en/services/suturas-heridas  — cambiada 2026-12-15
-- [ ] https://www.clinicahispanacruz3.com/services/curacion-heridas  — cambiada 2026-12-15
-- [ ] https://www.clinicahispanacruz3.com/en/services/curacion-heridas  — cambiada 2026-12-15
-- [ ] https://www.clinicahispanacruz3.com/services/vacunas  — cambiada 2026-12-15
-- [ ] https://www.clinicahispanacruz3.com/en/services/vacunas  — cambiada 2026-12-15
+- [x] https://www.clinicahispanacruz3.com/blog/cortada-necesita-puntos-casa-trabajo  — cambiada 2026-12-15
+- [x] https://www.clinicahispanacruz3.com/en/blog/cortada-necesita-puntos-casa-trabajo  — cambiada 2026-12-15
+- [x] https://www.clinicahispanacruz3.com/services/suturas-heridas  — cambiada 2026-12-15
+- [x] https://www.clinicahispanacruz3.com/en/services/suturas-heridas  — cambiada 2026-12-15
+- [x] https://www.clinicahispanacruz3.com/services/curacion-heridas  — cambiada 2026-12-15
+- [x] https://www.clinicahispanacruz3.com/en/services/curacion-heridas  — cambiada 2026-12-15
+- [x] https://www.clinicahispanacruz3.com/services/vacunas  — cambiada 2026-12-15
+- [x] https://www.clinicahispanacruz3.com/en/services/vacunas  — cambiada 2026-12-15
 
 ## Tanda 106
 
