@@ -6,25 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz3.com/`, cuenta **clinicahcruz3@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-15; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 99 de 104 URLs del sitemap indexadas · 5 sin indexar (4 rastreada sin indexar · 1 desconocida).
+**Estado (actualizado 2026-12-16; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 99 de 106 URLs del sitemap indexadas · 7 sin indexar (4 rastreada sin indexar · 2 sin datos · 1 desconocida).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 5 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
+6 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 107 — cambios del 2026-12-15 (post del blog semanal)  📨 ENVIADA 15/12/2026  ✅ PEDIDA 15/12/2026
-
-- [x] https://www.clinicahispanacruz3.com/blog/cortada-necesita-puntos-casa-trabajo  — cambiada 2026-12-15
-- [x] https://www.clinicahispanacruz3.com/en/blog/cortada-necesita-puntos-casa-trabajo  — cambiada 2026-12-15
-- [x] https://www.clinicahispanacruz3.com/services/suturas-heridas  — cambiada 2026-12-15
-- [x] https://www.clinicahispanacruz3.com/en/services/suturas-heridas  — cambiada 2026-12-15
-- [x] https://www.clinicahispanacruz3.com/services/curacion-heridas  — cambiada 2026-12-15
-- [x] https://www.clinicahispanacruz3.com/en/services/curacion-heridas  — cambiada 2026-12-15
-- [x] https://www.clinicahispanacruz3.com/services/vacunas  — cambiada 2026-12-15
-- [x] https://www.clinicahispanacruz3.com/en/services/vacunas  — cambiada 2026-12-15
-
-## Tanda 106
+## Tanda 108
 
 - [ ] https://www.clinicahispanacruz3.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · desconocida · 19 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · rastreada 2026-10-07 · indexada · 8 impr.
@@ -314,3 +303,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanacruz3.com/en/promociones  — cambiada 2026-12-11
 - [x] https://www.clinicahispanacruz3.com/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-21 · indexada · pedida 2026-10-16 · 137 impr.
 - [x] https://www.clinicahispanacruz3.com/en/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-24 · indexada · pedida 2026-10-16 · 12 impr.
+
+## Tanda 107 — cambios del 2026-12-15 (post del blog semanal)  📨 ENVIADA 15/12/2026  ✅ PEDIDA 15/12/2026
+
+- [x] https://www.clinicahispanacruz3.com/blog/cortada-necesita-puntos-casa-trabajo  — cambiada 2026-12-15
+- [x] https://www.clinicahispanacruz3.com/en/blog/cortada-necesita-puntos-casa-trabajo  — cambiada 2026-12-15
+- [x] https://www.clinicahispanacruz3.com/services/suturas-heridas  — cambiada 2026-12-15
+- [x] https://www.clinicahispanacruz3.com/en/services/suturas-heridas  — cambiada 2026-12-15
+- [x] https://www.clinicahispanacruz3.com/services/curacion-heridas  — cambiada 2026-12-15
+- [x] https://www.clinicahispanacruz3.com/en/services/curacion-heridas  — cambiada 2026-12-15
+- [x] https://www.clinicahispanacruz3.com/services/vacunas  — cambiada 2026-12-15
+- [x] https://www.clinicahispanacruz3.com/en/services/vacunas  — cambiada 2026-12-15
