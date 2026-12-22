@@ -13,16 +13,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-29).
 <!-- /tandas:auto -->
 
-## Tanda 109 — cambios del 2026-12-22 (post del blog semanal)  📨 ENVIADA 22/12/2026
+## Tanda 109 — cambios del 2026-12-22 (post del blog semanal)  📨 ENVIADA 22/12/2026  ✅ PEDIDA 22/12/2026
 
-- [ ] https://www.clinicahispanacruz3.com/blog/mareo-vertigo-oido-presion-azucar-urgente  — cambiada 2026-12-22
-- [ ] https://www.clinicahispanacruz3.com/en/blog/mareo-vertigo-oido-presion-azucar-urgente  — cambiada 2026-12-22
-- [ ] https://www.clinicahispanacruz3.com/services/condiciones-cronicas  — cambiada 2026-12-22
-- [ ] https://www.clinicahispanacruz3.com/en/services/condiciones-cronicas  — cambiada 2026-12-22
-- [ ] https://www.clinicahispanacruz3.com/services/examenes-sangre  — cambiada 2026-12-22
-- [ ] https://www.clinicahispanacruz3.com/en/services/examenes-sangre  — cambiada 2026-12-22
-- [ ] https://www.clinicahispanacruz3.com/services/electrocardiograma  — cambiada 2026-12-22
-- [ ] https://www.clinicahispanacruz3.com/en/services/electrocardiograma  — cambiada 2026-12-22
+- [x] https://www.clinicahispanacruz3.com/blog/mareo-vertigo-oido-presion-azucar-urgente  — cambiada 2026-12-22
+- [x] https://www.clinicahispanacruz3.com/en/blog/mareo-vertigo-oido-presion-azucar-urgente  — cambiada 2026-12-22
+- [x] https://www.clinicahispanacruz3.com/services/condiciones-cronicas  — cambiada 2026-12-22
+- [x] https://www.clinicahispanacruz3.com/en/services/condiciones-cronicas  — cambiada 2026-12-22
+- [x] https://www.clinicahispanacruz3.com/services/examenes-sangre  — cambiada 2026-12-22
+- [x] https://www.clinicahispanacruz3.com/en/services/examenes-sangre  — cambiada 2026-12-22
+- [x] https://www.clinicahispanacruz3.com/services/electrocardiograma  — cambiada 2026-12-22
+- [x] https://www.clinicahispanacruz3.com/en/services/electrocardiograma  — cambiada 2026-12-22
 
 ## Tanda 108
 
