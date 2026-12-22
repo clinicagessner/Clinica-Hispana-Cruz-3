@@ -13,6 +13,17 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-29).
 <!-- /tandas:auto -->
 
+## Tanda 109 — cambios del 2026-12-22 (post del blog semanal)  📨 ENVIADA 22/12/2026
+
+- [ ] https://www.clinicahispanacruz3.com/blog/mareo-vertigo-oido-presion-azucar-urgente  — cambiada 2026-12-22
+- [ ] https://www.clinicahispanacruz3.com/en/blog/mareo-vertigo-oido-presion-azucar-urgente  — cambiada 2026-12-22
+- [ ] https://www.clinicahispanacruz3.com/services/condiciones-cronicas  — cambiada 2026-12-22
+- [ ] https://www.clinicahispanacruz3.com/en/services/condiciones-cronicas  — cambiada 2026-12-22
+- [ ] https://www.clinicahispanacruz3.com/services/examenes-sangre  — cambiada 2026-12-22
+- [ ] https://www.clinicahispanacruz3.com/en/services/examenes-sangre  — cambiada 2026-12-22
+- [ ] https://www.clinicahispanacruz3.com/services/electrocardiograma  — cambiada 2026-12-22
+- [ ] https://www.clinicahispanacruz3.com/en/services/electrocardiograma  — cambiada 2026-12-22
+
 ## Tanda 108
 
 - [ ] https://www.clinicahispanacruz3.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · descubierta sin indexar · 18 impr.
@@ -21,7 +32,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz3.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-09 · rastreada 2026-09-15 · indexada · 3 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/ultrasonido  — cambiada 2026-10-09 · rastreada 2026-07-21 · rastreada sin indexar · pedida 2026-12-08 · 9 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-29 · rastreada 2026-07-21 · rastreada sin indexar · pedida 2026-12-08 · 5 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/condiciones-cronicas  — cambiada 2026-10-15 · rastreada 2026-07-22 · rastreada sin indexar · pedida 2026-12-03 · 3 impr.
 
 ## Historial (tandas pedidas)
 
