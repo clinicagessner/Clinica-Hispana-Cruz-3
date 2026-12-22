@@ -66,6 +66,7 @@ export function getRelatedPosts(slug: string, locale: string = "es", limit: numb
 // Servicios de cada post (§12 B1): cada servicio enlaza a sus artículos y así
 // ningún post queda con menos de 3 enlaces de contenido entrantes.
 export const POST_SERVICES: Record<string, string[]> = {
+  "mareo-vertigo-oido-presion-azucar-urgente": ["condiciones-cronicas", "examenes-sangre", "electrocardiograma"],
   "atencion-medica-sin-seguro-houston": ["condiciones-cronicas", "examen-fisico-escolar", "farmacia"],
   "azucar-baja-hipoglucemia-senales-que-hacer": ["condiciones-cronicas", "examenes-sangre", "electrocardiograma"],
   "cortada-necesita-puntos-casa-trabajo": ["suturas-heridas", "curacion-heridas", "vacunas"],
