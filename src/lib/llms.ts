@@ -3,8 +3,16 @@ import { getBlogPosts } from "@/lib/blog";
 import { getLocalizedService } from "@/lib/utils";
 import { getServiceFAQs } from "@/lib/service-faqs";
 import type { Service } from "@/types";
+import { I693_PAUSADO, I693_SERVICE_SLUGS, I693_POST_SLUGS, I693_AVISO } from "@/lib/pausas";
 
 const BASE = SITE_CONFIG.baseUrl;
+
+// Coletilla del I-693 pausado: los asistentes de IA citan llms.txt tal cual.
+const PAUSA_EN = I693_PAUSADO ? " (Temporarily paused until further notice.)" : "";
+const PAUSA_ES = I693_PAUSADO ? " (Temporalmente pausado hasta nuevo aviso.)" : "";
+const pausaServicio = (slug: string) => (I693_SERVICE_SLUGS.includes(slug) ? PAUSA_EN : "");
+const pausaPost = (slug: string) => (I693_POST_SLUGS.includes(slug) ? PAUSA_ES : "");
+const capital = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 
 const CATEGORY_LABELS: Record<Service["category"], string> = {
   "medicina-general": "General medicine and chronic conditions",
@@ -43,6 +51,12 @@ export function buildLlmsTxt(): string {
     `> ${SITE_CONFIG.name} is a Spanish-speaking primary care and minor urgent care clinic at ${CONTACT_INFO.address}, ${CONTACT_INFO.city}, ${CONTACT_INFO.state} ${CONTACT_INFO.zip} (southwest Houston, Braeswood near Meyerland). Open every day 9:00 AM–9:00 PM. Walk-ins welcome, no health insurance required, self-pay pricing. Care is provided 100% in Spanish; staff is bilingual (Spanish/English).`
   );
   lines.push("");
+  if (I693_PAUSADO) {
+    lines.push("## Notice");
+    lines.push(`- ${capital(I693_AVISO.en.text)} All other services continue as usual.`);
+    lines.push(`- Aviso: ${I693_AVISO.es.text} Los demás servicios siguen con normalidad.`);
+    lines.push("");
+  }
   lines.push(`Site language: Spanish is the default (no URL prefix). English pages use the /en prefix, e.g. [${BASE}/en/services/examen-dot](${BASE}/en/services/examen-dot)`);
   lines.push(`Content last updated: ${CONTENT_LAST_MODIFIED}. Full version: [${BASE}/llms-full.txt](${BASE}/llms-full.txt)`);
   lines.push("");
@@ -73,7 +87,7 @@ export function buildLlmsTxt(): string {
     lines.push(`### ${group.label}`);
     for (const s of group.services) {
       const en = getLocalizedService(s, "en");
-      lines.push(`- [${en.title}](${BASE}/en/services/${s.slug}) ([español](${BASE}/services/${s.slug})): ${en.description}`);
+      lines.push(`- [${en.title}](${BASE}/en/services/${s.slug}) ([español](${BASE}/services/${s.slug})): ${en.description}${pausaServicio(s.slug)}`);
     }
   }
   lines.push("");
@@ -84,7 +98,7 @@ export function buildLlmsTxt(): string {
   lines.push("");
   lines.push("## Patient guides (blog)");
   for (const post of posts) {
-    lines.push(`- [${post.title}](${BASE}/blog/${post.slug}): ${post.description} (updated ${post.dateModified || post.date})`);
+    lines.push(`- [${post.title}](${BASE}/blog/${post.slug}): ${post.description}${pausaPost(post.slug)} (updated ${post.dateModified || post.date})`);
   }
   lines.push("");
   lines.push("## Sister clinics (same owner, Clínicas Hispana Cruz group, Houston)");
@@ -129,6 +143,10 @@ export function buildLlmsFullTxt(): string {
       parts.push("");
       parts.push(`## ${l.title} (${locale})`);
       parts.push(`URL: [${url}](${url})`);
+      if (I693_PAUSADO && I693_SERVICE_SLUGS.includes(s.slug)) {
+        parts.push("");
+        parts.push(locale === "en" ? `Notice: ${I693_AVISO.en.text}` : `Aviso: ${I693_AVISO.es.text}`);
+      }
       parts.push("");
       parts.push(l.longDescription);
       const faqs = getServiceFAQs(s.slug, locale);
