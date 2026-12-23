@@ -6,25 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz3.com/`, cuenta **clinicahcruz3@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-22; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 100 de 106 URLs del sitemap indexadas · 6 sin indexar (5 rastreada sin indexar · 1 descubierta sin indexar).
+**Estado (actualizado 2026-12-23; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 100 de 108 URLs del sitemap indexadas · 8 sin indexar (5 rastreada sin indexar · 2 sin datos · 1 descubierta sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 3 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 2 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-29).
+5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-29).
 <!-- /tandas:auto -->
 
-## Tanda 109 — cambios del 2026-12-22 (post del blog semanal)  📨 ENVIADA 22/12/2026  ✅ PEDIDA 22/12/2026
-
-- [x] https://www.clinicahispanacruz3.com/blog/mareo-vertigo-oido-presion-azucar-urgente  — cambiada 2026-12-22
-- [x] https://www.clinicahispanacruz3.com/en/blog/mareo-vertigo-oido-presion-azucar-urgente  — cambiada 2026-12-22
-- [x] https://www.clinicahispanacruz3.com/services/condiciones-cronicas  — cambiada 2026-12-22
-- [x] https://www.clinicahispanacruz3.com/en/services/condiciones-cronicas  — cambiada 2026-12-22
-- [x] https://www.clinicahispanacruz3.com/services/examenes-sangre  — cambiada 2026-12-22
-- [x] https://www.clinicahispanacruz3.com/en/services/examenes-sangre  — cambiada 2026-12-22
-- [x] https://www.clinicahispanacruz3.com/services/electrocardiograma  — cambiada 2026-12-22
-- [x] https://www.clinicahispanacruz3.com/en/services/electrocardiograma  — cambiada 2026-12-22
-
-## Tanda 108
+## Tanda 110
 
 - [ ] https://www.clinicahispanacruz3.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · descubierta sin indexar · 18 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · rastreada 2026-10-07 · indexada · 7 impr.
@@ -327,3 +316,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanacruz3.com/en/services/curacion-heridas  — cambiada 2026-12-15
 - [x] https://www.clinicahispanacruz3.com/services/vacunas  — cambiada 2026-12-15
 - [x] https://www.clinicahispanacruz3.com/en/services/vacunas  — cambiada 2026-12-15
+
+## Tanda 109 — cambios del 2026-12-22 (post del blog semanal)  📨 ENVIADA 22/12/2026  ✅ PEDIDA 22/12/2026
+
+- [x] https://www.clinicahispanacruz3.com/blog/mareo-vertigo-oido-presion-azucar-urgente  — cambiada 2026-12-22
+- [x] https://www.clinicahispanacruz3.com/en/blog/mareo-vertigo-oido-presion-azucar-urgente  — cambiada 2026-12-22
+- [x] https://www.clinicahispanacruz3.com/services/condiciones-cronicas  — cambiada 2026-12-22
+- [x] https://www.clinicahispanacruz3.com/en/services/condiciones-cronicas  — cambiada 2026-12-22
+- [x] https://www.clinicahispanacruz3.com/services/examenes-sangre  — cambiada 2026-12-22
+- [x] https://www.clinicahispanacruz3.com/en/services/examenes-sangre  — cambiada 2026-12-22
+- [x] https://www.clinicahispanacruz3.com/services/electrocardiograma  — cambiada 2026-12-22
+- [x] https://www.clinicahispanacruz3.com/en/services/electrocardiograma  — cambiada 2026-12-22
