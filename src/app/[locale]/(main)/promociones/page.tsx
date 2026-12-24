@@ -15,11 +15,12 @@ import { CONTACT_INFO, GOOGLE_REVIEWS_DATA, SITE_CONFIG } from "@/lib/constants"
 import { seoTitle, social } from "@/lib/seo";
 import { getGooglePlaceData } from "@/lib/google-places";
 
+import { metaUnica } from "@/lib/meta-unica";
 type MetadataProps = {
   params: Promise<{ locale: string }>;
 };
 
-export async function generateMetadata({ params }: MetadataProps): Promise<Metadata> {
+async function metadataBase({ params }: MetadataProps): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "promotions" });
   const localePath = locale === "en" ? "/en" : "";
@@ -246,4 +247,9 @@ export default async function PromotionsPage({ params }: Props) {
       </div>
     </>
   );
+}
+
+export async function generateMetadata(props: Parameters<typeof metadataBase>[0]) {
+  const { locale } = await props.params;
+  return metaUnica(await metadataBase(props), "pagina", locale, "promociones");
 }

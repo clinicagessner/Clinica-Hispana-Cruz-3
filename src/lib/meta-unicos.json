@@ -118,5 +118,11 @@
  },
  "es|blog|salud-hombre-houston-chequeos-preventivos": {
   "t": "Salud del hombre en Houston: chequeos preventivos | Cruz 3"
+ },
+ "es|pagina|promociones": {
+  "t": "Promociones y paquetes médicos en Houston | Clínica Cruz #3"
+ },
+ "en|pagina|promociones": {
+  "t": "Medical Promotions and Packages in Houston | Clínica Cruz #3"
  }
 }
