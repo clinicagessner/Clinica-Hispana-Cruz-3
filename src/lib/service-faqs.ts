@@ -175,7 +175,7 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
       },
       {
         "question": "¿Qué opciones de anticoncepción hormonal hay en la clínica?",
-        "answer": "En la consulta de ginecología te explicamos las pastillas anticonceptivas y la inyección anticonceptiva, que se aplica en el consultorio. Antes revisamos tu presión y, si hace falta, hacemos una prueba de embarazo. La consulta inicial es gratis; los exámenes y el tratamiento se pagan aparte."
+        "answer": "Cerca de Braeswood, en la consulta de ginecología te contamos cómo funcionan las pastillas y la inyección para no embarazarte; la inyección te la ponemos en el mismo consultorio. Primero medimos tu presión y, si se necesita, te hacemos una prueba de embarazo. No pagas la primera consulta, solo los exámenes y el tratamiento."
       }
     ],
     "faqsEn": [
