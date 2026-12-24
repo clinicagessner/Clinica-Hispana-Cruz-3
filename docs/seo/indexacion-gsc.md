@@ -13,6 +13,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-29).
 <!-- /tandas:auto -->
 
+## Tanda 111 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+
+- [ ] https://www.clinicahispanacruz3.com/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanacruz3.com/en/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanacruz3.com/  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanacruz3.com/en  — cambiada 2026-12-25
+
 ## Tanda 110
 
 - [ ] https://www.clinicahispanacruz3.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · descubierta sin indexar · 18 impr.
