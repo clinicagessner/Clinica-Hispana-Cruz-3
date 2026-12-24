@@ -20,6 +20,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz3.com/  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacruz3.com/en  — cambiada 2026-12-25
 
+## Tanda 112 — cambios del 2026-12-25 (Textos de servicio con redacción propia)
+
+- [ ] https://www.clinicahispanacruz3.com/services/ginecologia  — cambiada 2026-12-25
+
 ## Tanda 110
 
 - [ ] https://www.clinicahispanacruz3.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-10-09 · descubierta sin indexar · 18 impr.
