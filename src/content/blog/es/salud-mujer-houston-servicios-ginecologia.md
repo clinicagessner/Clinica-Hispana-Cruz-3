@@ -23,7 +23,7 @@ Llevas a los niños a sus vacunas, al examen físico de la escuela y al dentista
 
 Con el embarazo y el parto, muchas mujeres tienen controles frecuentes. Después, el seguimiento se corta de golpe. Entre lo que más se olvida:
 
-- El Papanicolaou y la revisión de cuello uterino, que siguen siendo necesarios aunque ya no planees más embarazos.
+- El [examen de Papanicolaou](/services/ginecologia) y la revisión de cuello uterino, que siguen siendo necesarios aunque ya no planees más embarazos.
 - La exploración de mamas y saber reconocer cambios en tu propio cuerpo.
 - Un método anticonceptivo que de verdad se ajuste a tu vida actual.
 - Análisis por cansancio: la anemia y los problemas de tiroides son frecuentes en mamás y se confunden con "estar agotada".
