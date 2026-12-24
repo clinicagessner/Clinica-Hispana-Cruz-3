@@ -16,8 +16,8 @@ export async function generateMetadata({ params }: MetadataProps): Promise<Metad
 
   const pageTitle = seoTitle(locale === "en" ? "HIPAA Privacy Policy" : "Política de privacidad HIPAA");
   const description = locale === "en"
-    ? "Privacy policy and HIPAA notice of privacy practices of Clínica Hispana Cruz: how we protect your health information."
-    : "Política de privacidad y aviso de prácticas de privacidad HIPAA de Clínica Hispana Cruz: cómo protegemos tu información de salud.";
+    ? "Privacy policy and HIPAA notice of privacy practices of Clínica Hispana Cruz #3: how we protect your health information."
+    : "Política de privacidad y aviso de prácticas de privacidad HIPAA de Clínica Hispana Cruz #3: cómo protegemos tu información de salud.";
   const pageUrl = `${SITE_CONFIG.baseUrl}${localePath}/privacy`;
 
   return {
