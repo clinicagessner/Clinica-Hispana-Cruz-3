@@ -15,6 +15,7 @@ import { MedicalReview } from "@/components/seo/medical-review";
 import { AvisoPausaI693 } from "@/components/ui/aviso-pausa";
 import { I693_POST_SLUGS } from "@/lib/pausas";
 
+import { metaUnica } from "@/lib/meta-unica";
 // Dates in frontmatter are plain YYYY-MM-DD; format them in UTC so the day
 // does not shift depending on the server timezone.
 function formatPostDate(iso: string, locale: string) {
@@ -41,7 +42,7 @@ export async function generateStaticParams() {
   );
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+async function metadataBase({ params }: Props): Promise<Metadata> {
   const { slug, locale } = await params;
   const post = getBlogPost(slug, locale);
 
@@ -351,4 +352,9 @@ function parseMarkdown(markdown: string, localePath = ""): string {
     .replace(/<\/table><\/div><\/p>/g, '</table></div>');
 
   return html;
+}
+
+export async function generateMetadata(props: Parameters<typeof metadataBase>[0]) {
+  const { locale, slug } = await props.params;
+  return metaUnica(await metadataBase(props), "blog", locale, slug);
 }
