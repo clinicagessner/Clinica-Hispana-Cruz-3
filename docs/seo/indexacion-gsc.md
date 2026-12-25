@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-29).
 <!-- /tandas:auto -->
 
-## Tanda 111 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026
+## Tanda 111 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026  ✅ PEDIDA 25/12/2026
 
-- [ ] https://www.clinicahispanacruz3.com/promociones  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz3.com/en/promociones  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz3.com/  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz3.com/en  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz3.com/services/ginecologia  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz3.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacruz3.com/services/extraccion-implantes  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacruz3.com/services/drenaje-abscesos  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacruz3.com/services/unas-encarnadas  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacruz3.com/services/salud-hombre  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz3.com/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz3.com/en/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz3.com/  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz3.com/en  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz3.com/services/ginecologia  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz3.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz3.com/services/extraccion-implantes  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz3.com/services/drenaje-abscesos  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz3.com/services/unas-encarnadas  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz3.com/services/salud-hombre  — cambiada 2026-12-24
 
 ## Tanda 113 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
