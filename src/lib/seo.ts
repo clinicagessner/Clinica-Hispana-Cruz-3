@@ -49,7 +49,7 @@ export const ADS_LANDING_META: Record<string, Partial<Record<"es" | "en", { titl
     },
     "en": {
       "title": "Diabetes, Blood Pressure & Cholesterol Care | Cruz #3",
-      "description": "Diabetes, high blood pressure and cholesterol care in Houston, TX: A1C lab work, medication adjustment and e-prescriptions. Walk-in, in Spanish."
+      "description": "Diabetes, high blood pressure and cholesterol care on S Braeswood Blvd, Houston: A1C lab work, medication adjustment and e-prescriptions. Walk-in."
     }
   },
   "ginecologia": {
