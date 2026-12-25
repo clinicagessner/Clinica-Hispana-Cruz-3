@@ -187,16 +187,16 @@ export const SERVICES: Service[] = [
       "allergy clinic houston"
     ],
     "features": [
-      "Evaluación de síntomas y desencadenantes",
+      "Atención en español",
       "Tratamiento de alergias respiratorias y de piel",
       "Manejo de rinitis y congestión",
-      "Atención en español"
+      "Evaluación de síntomas y desencadenantes"
     ],
     "featuresEn": [
-      "Evaluation of symptoms and triggers",
+      "Care in Spanish",
       "Treatment of respiratory and skin allergies",
       "Management of rhinitis and congestion",
-      "Care in Spanish"
+      "Evaluation of symptoms and triggers"
     ],
     "highlighted": false,
     "order": 3
@@ -227,16 +227,16 @@ export const SERVICES: Service[] = [
       "respiratory illness houston"
     ],
     "features": [
-      "Prueba rápida de flu y COVID",
+      "Atención sin cita en español",
       "Diagnóstico con prueba rápida",
       "Tratamiento de gripe, tos y bronquitis",
-      "Atención sin cita en español"
+      "Prueba rápida de flu y COVID"
     ],
     "featuresEn": [
-      "Rapid flu and COVID testing",
+      "Walk-in care in Spanish",
       "Diagnosis with a rapid test",
       "Treatment of flu, cough and bronchitis",
-      "Walk-in care in Spanish"
+      "Rapid flu and COVID testing"
     ],
     "highlighted": false,
     "order": 4
@@ -267,16 +267,16 @@ export const SERVICES: Service[] = [
       "kids physical houston"
     ],
     "features": [
-      "Examen físico completo",
+      "Atención en español",
       "Revisión de signos vitales",
       "Formularios escolares y deportivos llenados",
-      "Atención en español"
+      "Examen físico completo"
     ],
     "featuresEn": [
-      "Complete physical exam",
+      "Care in Spanish",
       "Vital-signs check",
       "School and sports forms completed",
-      "Care in Spanish"
+      "Complete physical exam"
     ],
     "highlighted": false,
     "order": 5
@@ -316,22 +316,22 @@ export const SERVICES: Service[] = [
       "vaginal infection treatment houston"
     ],
     "features": [
+      "Anticoncepción hormonal: pastillas o inyección",
+      "Atención privada en español",
       "Examen de papanicolaou y chequeo ginecológico",
       "Cultivos vaginales",
       "Tratamiento de infecciones vaginales",
       "Orden de mamografía",
-      "Ultrasonido pélvico y anticoncepción inyectable",
-      "Anticoncepción hormonal: pastillas o inyección",
-      "Atención privada en español"
+      "Ultrasonido pélvico y anticoncepción inyectable"
     ],
     "featuresEn": [
+      "Hormonal birth control: pill or shot",
+      "Private care in Spanish",
       "Pap smear and gynecological checkup",
       "Vaginal cultures",
       "Treatment of vaginal infections",
       "Mammogram order",
-      "Pelvic ultrasound and contraceptive shot",
-      "Hormonal birth control: pill or shot",
-      "Private care in Spanish"
+      "Pelvic ultrasound and contraceptive shot"
     ],
     "relatedPosts": ["salud-mujer-houston-servicios-ginecologia"],
     "highlighted": true,
@@ -409,16 +409,16 @@ export const SERVICES: Service[] = [
       "birth control pills houston"
     ],
     "features": [
-      "Orientación personalizada",
+      "Atención en español",
       "Pastillas e inyección anticonceptiva",
       "Inicio y seguimiento del método",
-      "Atención en español"
+      "Orientación personalizada"
     ],
     "featuresEn": [
-      "Personalized guidance",
+      "Care in Spanish",
       "Birth control pills and injection",
       "Method start and follow-up",
-      "Care in Spanish"
+      "Personalized guidance"
     ],
     "highlighted": false,
     "order": 8
@@ -449,16 +449,16 @@ export const SERVICES: Service[] = [
       "birth control implant removal houston"
     ],
     "features": [
-      "Procedimiento ambulatorio",
+      "Cuidado posterior explicado",
       "Anestesia local",
       "Personal capacitado",
-      "Cuidado posterior explicado"
+      "Procedimiento ambulatorio"
     ],
     "featuresEn": [
-      "Outpatient procedure",
+      "After-care explained",
       "Local anesthesia",
       "Trained staff",
-      "After-care explained"
+      "Outpatient procedure"
     ],
     "highlighted": false,
     "order": 9
@@ -588,16 +588,16 @@ export const SERVICES: Service[] = [
       "uti doctor houston"
     ],
     "features": [
-      "Examen de orina en la clínica",
+      "Atención sin cita en español",
       "Diagnóstico de infección urinaria",
       "Tratamiento si hay infección",
-      "Atención sin cita en español"
+      "Examen de orina en la clínica"
     ],
     "featuresEn": [
-      "In-clinic urinalysis",
+      "Walk-in care in Spanish",
       "Diagnosis of urinary infection",
       "Treatment if there's an infection",
-      "Walk-in care in Spanish"
+      "In-clinic urinalysis"
     ],
     "highlighted": false,
     "order": 12
@@ -628,16 +628,16 @@ export const SERVICES: Service[] = [
       "stool lab houston"
     ],
     "features": [
-      "Análisis de heces fecales",
+      "Resultados explicados en español",
       "Detección de parásitos e infecciones",
       "Evaluación de síntomas digestivos",
-      "Resultados explicados en español"
+      "Análisis de heces fecales"
     ],
     "featuresEn": [
-      "Stool analysis",
+      "Results explained in Spanish",
       "Detection of parasites and infections",
       "Digestive symptom evaluation",
-      "Results explained in Spanish"
+      "Stool analysis"
     ],
     "highlighted": false,
     "order": 13
@@ -668,16 +668,16 @@ export const SERVICES: Service[] = [
       "strep throat doctor houston"
     ],
     "features": [
-      "Prueba rápida de estreptococo",
+      "Atención sin cita en español",
       "Prueba rápida en la clínica",
       "Tratamiento si es positivo",
-      "Atención sin cita en español"
+      "Prueba rápida de estreptococo"
     ],
     "featuresEn": [
-      "Rapid strep test",
+      "Walk-in care in Spanish",
       "Rapid test at the clinic",
       "Treatment if positive",
-      "Walk-in care in Spanish"
+      "Rapid strep test"
     ],
     "highlighted": false,
     "order": 14
@@ -708,16 +708,16 @@ export const SERVICES: Service[] = [
       "tb skin test houston"
     ],
     "features": [
-      "Prueba cutánea de tuberculosis (PPD)",
+      "Atención en español",
       "Lectura del resultado",
       "Útil para trabajo y escuela",
-      "Atención en español"
+      "Prueba cutánea de tuberculosis (PPD)"
     ],
     "featuresEn": [
-      "Tuberculosis skin test (PPD)",
+      "Care in Spanish",
       "Result reading",
       "Useful for work and school",
-      "Care in Spanish"
+      "Tuberculosis skin test (PPD)"
     ],
     "highlighted": false,
     "order": 15
@@ -748,16 +748,16 @@ export const SERVICES: Service[] = [
       "sti testing houston"
     ],
     "features": [
-      "Pruebas confidenciales y sin juicios",
+      "Atención en español",
       "Evaluación de síntomas y riesgo",
       "Tratamiento disponible",
-      "Atención en español"
+      "Pruebas confidenciales y sin juicios"
     ],
     "featuresEn": [
-      "Confidential, judgment-free testing",
+      "Care in Spanish",
       "Symptom and risk assessment",
       "Treatment available",
-      "Care in Spanish"
+      "Confidential, judgment-free testing"
     ],
     "highlighted": false,
     "order": 16
@@ -788,16 +788,16 @@ export const SERVICES: Service[] = [
       "drug screening houston"
     ],
     "features": [
-      "Prueba de drogas para empleo",
+      "Documentación del resultado",
       "Prueba de alcohol",
       "Proceso rápido",
-      "Documentación del resultado"
+      "Prueba de drogas para empleo"
     ],
     "featuresEn": [
-      "Drug test for employment",
+      "Result documentation",
       "Alcohol test",
       "Fast process",
-      "Result documentation"
+      "Drug test for employment"
     ],
     "highlighted": false,
     "order": 17
@@ -871,16 +871,16 @@ export const SERVICES: Service[] = [
       "abdominal ultrasound houston"
     ],
     "features": [
-      "Ultrasonido abdominal y pélvico",
+      "Atención en español",
       "Ultrasonido de embarazo",
       "Equipo moderno",
-      "Atención en español"
+      "Ultrasonido abdominal y pélvico"
     ],
     "featuresEn": [
-      "Abdominal and pelvic ultrasound",
+      "Care in Spanish",
       "Pregnancy ultrasound",
       "Modern equipment",
-      "Care in Spanish"
+      "Abdominal and pelvic ultrasound"
     ],
     "highlighted": false,
     "order": 19
@@ -1002,16 +1002,16 @@ export const SERVICES: Service[] = [
       "tdap vaccine houston"
     ],
     "features": [
-      "Vacuna contra la influenza (flu)",
+      "Atención en español",
       "Toxoide tetánico",
       "Aplicación por personal médico",
-      "Atención en español"
+      "Vacuna contra la influenza (flu)"
     ],
     "featuresEn": [
-      "Influenza (flu) vaccine",
+      "Care in Spanish",
       "Tetanus toxoid",
       "Administered by medical staff",
-      "Care in Spanish"
+      "Influenza (flu) vaccine"
     ],
     "highlighted": false,
     "order": 22
@@ -1042,22 +1042,22 @@ export const SERVICES: Service[] = [
       "vitamin drip houston"
     ],
     "features": [
+      "Sin cita, sin ayuno y sin seguro",
+      "Atención en español",
       "Sueros vitaminados con vitamina B12, aplicados por personal médico",
       "Promoción: 50% de descuento, $149",
       "Consulta médica y análisis de orina gratis con la promoción",
       "Evaluación previa por el equipo médico",
-      "Inyección de vitamina B12",
-      "Sin cita, sin ayuno y sin seguro",
-      "Atención en español"
+      "Inyección de vitamina B12"
     ],
     "featuresEn": [
+      "Walk-in, no fasting, no insurance",
+      "Care in Spanish",
       "Vitamin IV drips with vitamin B12, given by medical staff",
       "Promotion: 50% off, $149",
       "Free medical visit and urinalysis with the promotion",
       "Prior evaluation by the medical team",
-      "Vitamin B12 injection",
-      "Walk-in, no fasting, no insurance",
-      "Care in Spanish"
+      "Vitamin B12 injection"
     ],
     "relatedPosts": ["vitamina-b12-beneficios-inyecciones-houston"],
     "highlighted": false,
@@ -1089,16 +1089,16 @@ export const SERVICES: Service[] = [
       "cut treatment houston"
     ],
     "features": [
-      "Cierre de heridas con suturas",
+      "Indicaciones de cuidado posterior",
       "Limpieza y desinfección",
       "Atención sin cita previa",
-      "Indicaciones de cuidado posterior"
+      "Cierre de heridas con suturas"
     ],
     "featuresEn": [
-      "Wound closure with sutures",
+      "After-care instructions",
       "Cleaning and disinfection",
       "Walk-ins welcome",
-      "After-care instructions"
+      "Wound closure with sutures"
     ],
     "highlighted": false,
     "order": 24
@@ -1129,16 +1129,16 @@ export const SERVICES: Service[] = [
       "wound cleaning houston"
     ],
     "features": [
-      "Limpieza y desinfección",
+      "Atención en español",
       "Cambio de vendajes",
       "Seguimiento de la cicatrización",
-      "Atención en español"
+      "Limpieza y desinfección"
     ],
     "featuresEn": [
-      "Cleaning and disinfection",
+      "Care in Spanish",
       "Dressing changes",
       "Healing follow-up",
-      "Care in Spanish"
+      "Cleaning and disinfection"
     ],
     "highlighted": false,
     "order": 25
@@ -1169,16 +1169,16 @@ export const SERVICES: Service[] = [
       "lipoma removal houston"
     ],
     "features": [
-      "Procedimientos ambulatorios",
+      "Cuidado posterior explicado",
       "Anestesia local",
       "Extracción de lunares, quistes y lipomas",
-      "Cuidado posterior explicado"
+      "Procedimientos ambulatorios"
     ],
     "featuresEn": [
-      "Outpatient procedures",
+      "After-care explained",
       "Local anesthesia",
       "Removal of moles, cysts and lipomas",
-      "After-care explained"
+      "Outpatient procedures"
     ],
     "highlighted": false,
     "order": 26
@@ -1209,16 +1209,16 @@ export const SERVICES: Service[] = [
       "boil treatment houston"
     ],
     "features": [
-      "Drenaje del absceso",
+      "Indicaciones de cuidado posterior",
       "Limpieza y desinfección",
       "Anestesia local",
-      "Indicaciones de cuidado posterior"
+      "Drenaje del absceso"
     ],
     "featuresEn": [
-      "Abscess drainage",
+      "After-care instructions",
       "Cleaning and disinfection",
       "Local anesthesia",
-      "After-care instructions"
+      "Abscess drainage"
     ],
     "highlighted": false,
     "order": 27
@@ -1249,16 +1249,16 @@ export const SERVICES: Service[] = [
       "toenail doctor houston"
     ],
     "features": [
-      "Tratamiento de la uña encarnada",
+      "Indicaciones de cuidado posterior",
       "Anestesia local",
       "Alivio del dolor",
-      "Indicaciones de cuidado posterior"
+      "Tratamiento de la uña encarnada"
     ],
     "featuresEn": [
-      "Ingrown toenail treatment",
+      "After-care instructions",
       "Local anesthesia",
       "Pain relief",
-      "After-care instructions"
+      "Ingrown toenail treatment"
     ],
     "highlighted": false,
     "order": 28
