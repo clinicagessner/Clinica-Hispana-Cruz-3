@@ -99,12 +99,12 @@
       "hoursWeekday": "Lunes a Viernes: 9:00 AM - 9:00 PM",
       "hoursWeekend": "Sábado y Domingo: 9:00 AM - 9:00 PM",
       "email": "Correo",
-      "footerNote": "Estamos ubicados en el corazón de Houston, con fácil acceso y estacionamiento gratuito."
+      "footerNote": "Nos encuentras en S Braeswood Blvd, Houston, con fácil acceso y estacionamiento gratuito."
     }
   },
   "faq": {
     "title": "Preguntas Frecuentes sobre Nuestra Clínica Hispana",
-    "subtitle": "Respuestas a las preguntas más comunes sobre servicios médicos en Houston",
+    "subtitle": "Dudas frecuentes sobre la atención en Clínica Hispana Cruz #3",
     "q1": "¿Cómo funciona llegar a Clínica Hispana Cruz #3 sin haber reservado?",
     "a1": "Entras por la puerta de S Braeswood, das tu nombre en recepción y quedas registrado por orden de llegada. No hace falta apartar un horario por teléfono ni en línea. Tener a mano tu ID y los nombres de las pastillas o inhaladores que usas a diario agiliza ese primer paso en el mostrador.",
     "q2": "Si no tengo seguro médico, ¿cómo pago la consulta?",
@@ -153,7 +153,7 @@
     "call": "Llamar"
   },
   "footer": {
-    "tagline": "Su clínica hispana en Houston, TX: su salud es nuestra prioridad",
+    "tagline": "Clínica Hispana Cruz #3: su salud es nuestra prioridad",
     "quickLinks": "Enlaces Rápidos",
     "contactInfo": "Información de Contacto",
     "followUs": "Síguenos",
@@ -245,13 +245,13 @@
     "relatedPosts": "Artículos Relacionados",
     "updated": "Actualizado el",
     "ctaTitle": "¿Necesita atención médica?",
-    "ctaDescription": "Estamos aquí para ayudarle. Llame ahora para agendar su cita o visite nuestra clínica sin cita previa.",
+    "ctaDescription": "Clínica Hispana Cruz #3 le ayuda hoy: llame o venga a S Braeswood Blvd, Houston sin cita.",
     "callNow": "Llamar ahora:"
   },
   "promotions": {
     "eyebrow": "Promociones",
     "title": "Promociones y Paquetes de Salud",
-    "subtitle": "Aproveche nuestros paquetes médicos a precios accesibles en Houston, TX. Atención 100% en español, sin cita previa y sin necesidad de seguro.",
+    "subtitle": "Paquetes médicos de Clínica Hispana Cruz #3 a precios accesibles. En S Braeswood Blvd, Houston atendemos en español, sin cita ni seguro.",
     "viewAll": "Ver todas las promociones",
     "viewPromotion": "Ver promoción",
     "viewDetail": "Ver detalles",
@@ -270,7 +270,7 @@
     "reviewsSuffix": "+ reseñas en Google",
     "pageEyebrow": "Promociones",
     "pageTitle": "Promociones de Nuestra Clínica Hispana en Houston",
-    "pageSubtitle": "Paquetes médicos a precios accesibles. Atención 100% en español, sin cita previa y sin necesidad de seguro.",
+    "pageSubtitle": "Paquetes a buen precio en Clínica Hispana Cruz #3: en español, sin cita y sin seguro.",
     "pricing": {
       "title": "Precios de referencia de nuestros paquetes",
       "subtitle": "Precios de pago directo, sin seguro médico. Cada paquete incluye lo que se indica en su promoción.",
@@ -281,18 +281,18 @@
     "faqTitle": "Preguntas frecuentes sobre las promociones",
     "faq": {
       "q1": "¿Hasta cuándo están disponibles las promociones?",
-      "a1": "Nuestras promociones son por tiempo limitado y los precios pueden cambiar. Le recomendamos llamarnos o escribirnos para confirmar la disponibilidad y agendar su cita.",
+      "a1": "Promociones por tiempo limitado en Clínica Hispana Cruz #3. Confirme precio por teléfono antes de visitar S Braeswood Blvd, Houston.",
       "q2": "¿Necesito cita o seguro médico?",
-      "a2": "No necesita seguro médico. Atendemos sin cita previa y también puede agendar con anticipación. Manejamos precios accesibles de pago directo.",
+      "a2": "Sin seguro en Clínica Hispana Cruz #3: pago directo. Sin cita en S Braeswood Blvd, Houston, o agende si prefiere.",
       "q3": "¿Cómo reservo una promoción?",
-      "a3": "Puede llamarnos, usar el botón Cómo llegar para visitarnos, o llenar el formulario de contacto y nuestro equipo se comunicará con usted para coordinar su cita.",
+      "a3": "Llame a Clínica Hispana Cruz #3, use el botón Cómo llegar hacia S Braeswood Blvd, Houston o llene el formulario y le contactamos.",
       "q4": "¿Cuánto cuesta un chequeo general en la clínica?",
       "a4": "Nuestro Chequeo General Completo cuesta {price} en promoción e incluye examen general de sangre, A1C, examen de orina y consulta médica sin costo adicional. Es un precio de pago directo, sin necesidad de seguro.",
       "q5": "¿Cuánto cuesta un chequeo para mujeres o para hombres?",
       "a5": "El Chequeo Completo de Mujer cuesta {priceWomen} e incluye Papanicolaou, consulta ginecológica y orden de mamografía. El Examen Completo para Hombres cuesta {priceMen} e incluye examen de orina, examen de próstata, testosterona y consulta médica gratis."
     },
     "formTitle": "¿Le interesa una promoción? Escríbanos",
-    "formSubtitle": "Déjenos sus datos y le contactamos para agendar su cita.",
+    "formSubtitle": "Deje sus datos y Clínica Hispana Cruz #3 le llama para agendar.",
     "metaTitle": "Promociones y Precios de Paquetes Médicos en Houston TX",
     "metaDescription": "Precios y promociones de paquetes médicos en Clínica Hispana Cruz #3, Houston TX: chequeo general, chequeos para mujeres y hombres, perfil hormonal, salud íntima y más. Sin seguro, sin cita previa y 100% en español."
   },
