@@ -1349,9 +1349,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Testosterone Check",
     price: "$79",
     blurb:
-      "¿Cansado, con menos energía o con menos deseo sexual? Revisa tu testosterona con examen de orina incluido y consulta médica gratis. Precio regular $220, ahora por solo $79.",
+      "¿Sin energía y con menos deseo que antes? Mide tu testosterona en S Braeswood Blvd: $79 con examen de orina y consulta médica gratis. El precio regular es de $220.",
     blurbEn:
-      "Tired, low on energy, or experiencing less sexual desire? Check your testosterone with a urine test included and a free medical consultation. Regular price $220, now only $79.",
+      "Out of energy and with less desire than before? Measure your testosterone on S Braeswood Blvd: $79 with a urine test and a free medical consultation. The regular price is $220.",
     includes: [
       "Examen de testosterona",
       "Examen de orina",
@@ -1373,9 +1373,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Comprehensive Breast Health Evaluation",
     price: "$175",
     blurb:
-      "¿Hace cuánto no revisas tus senos? Evaluación integral de salud mamaria con ultrasonido mamario bilateral, examen general de sangre y consulta médica gratis. Precio regular $350, ahora por solo $175.",
+      "Dale a tus senos la revisión que has pospuesto: ultrasonido de las dos mamas, examen general de sangre y consulta médica gratis por $175. Normalmente cuesta $350.",
     blurbEn:
-      "How long since your last breast check? Comprehensive breast health evaluation with bilateral breast ultrasound, general blood test and a free medical consultation. Regular price $350, now only $175.",
+      "Give your breasts the check you have postponed: an ultrasound of both breasts, a general blood test and a free medical consultation for $175. It normally costs $350.",
     includes: [
       "Ultrasonido mamario bilateral",
       "Examen general de sangre",
@@ -1397,9 +1397,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Complete Prostate Checkup",
     price: "$149",
     blurb:
-      "Chequea tu salud hoy y gana tranquilidad: PSA en sangre, ultrasonido prostático y examen de orina, con consulta gratis. Precio regular $300, ahora en promoción por $149.",
+      "Próstata revisada en una sola cita: examen de PSA en sangre, ultrasonido prostático y examen de orina, y no pagas la consulta. Promoción de $149 sobre un precio regular de $300.",
     blurbEn:
-      "Check your health today and gain peace of mind: blood PSA, prostate ultrasound and urine test, with a free consultation. Regular price $300, now on promotion for $149.",
+      "Your prostate checked in a single appointment: blood PSA test, prostate ultrasound and urine test, and you do not pay for the consultation. $149 promotion on a $300 regular price.",
     includes: [
       "Examen de PSA (próstata) en sangre",
       "Ultrasonido prostático",
@@ -1423,9 +1423,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Women's Checkup with Ultrasound",
     price: "$179",
     blurb:
-      "¿Hace cuánto no revisas tu salud femenina? Chequeo completo con ultrasonido pélvico, Papanicolaou y examen de orina, más consulta médica gratis. Precio regular $300, ahora por solo $179.",
+      "Un chequeo de mujer que junta ultrasonido pélvico, Papanicolaou y examen de orina, con la consulta médica gratis. Hoy está en $179; su precio regular es $300.",
     blurbEn:
-      "How long since you last checked your feminine health? Complete checkup with a pelvic ultrasound, Pap smear and urine test, plus a free medical consultation. Regular price $300, now only $179.",
+      "A women's checkup that combines a pelvic ultrasound, Pap smear and urine test, with a free medical consultation. It is $179 today; the regular price is $300.",
     includes: [
       "Ultrasonido pélvico",
       "Examen de Papanicolaou",
@@ -1449,9 +1449,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Signs of Low Testosterone",
     price: null,
     blurb:
-      "¿Cansancio, menos deseo sexual y aumento de barriga? No siempre es la edad: podría ser testosterona baja. Un examen de sangre puede medir tus niveles, y detectar a tiempo hace la diferencia.",
+      "No le eches toda la culpa a la edad: el cansancio, la falta de deseo y la barriga que crece pueden deberse a testosterona baja. Con un examen de sangre conoces tus niveles y actúas a tiempo.",
     blurbEn:
-      "Tiredness, less sexual desire and belly gain? It's not always your age: it could be low testosterone. A blood test can measure your levels, and catching it early makes the difference.",
+      "Do not blame it all on age: tiredness, lack of desire and a growing belly can be due to low testosterone. A blood test shows your levels so you can act in time.",
     includes: [
       "Cansancio constante",
       "Menos deseo sexual",
@@ -1501,9 +1501,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Complete General Checkup",
     price: "$99",
     blurb:
-      "Cuídate hoy, vive mejor mañana. Chequeo general completo por solo $99 (valor regular $250) para detectar a tiempo presión alta, diabetes y colesterol alto. Incluye examen general de sangre, A1C y examen de orina, con consulta médica gratis.",
+      "Detecta a tiempo presión alta, diabetes y colesterol alto con un chequeo general de $99 (valor regular $250): examen general de sangre, A1C, examen de orina y consulta médica gratis.",
     blurbEn:
-      "Take care of yourself today, live better tomorrow. Complete general checkup for only $99 (regular value $250) to detect high blood pressure, diabetes and high cholesterol early. Includes complete blood work, A1C and urine test, with a free medical consultation.",
+      "Catch high blood pressure, diabetes and high cholesterol early with a $99 general checkup (regular value $250): general blood test, A1C, urine test and a free medical consultation.",
     includes: [
       "Examen general de sangre",
       "A1C (hemoglobina glicosilada)",
@@ -1528,9 +1528,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Complete Women's Checkup",
     price: "$79",
     blurb:
-      "Chequeo ginecológico completo para el cuidado preventivo de la mujer: examen Papanicolaou, consulta ginecológica gratis, examen de orina y orden de mamografía, todo en una sola visita.",
+      "Cuidado preventivo para la mujer en una sola visita: Papanicolaou, examen de orina, orden de mamografía y la consulta ginecológica gratis.",
     blurbEn:
-      "A complete gynecological checkup for women's preventive care: Pap smear, free gynecological consultation, urine test and mammogram order, all in a single visit.",
+      "Preventive care for women in a single visit: Pap smear, urine test, mammogram order and a free gynecological consultation.",
     includes: [
       "Examen Papanicolaou",
       "Consulta ginecológica gratis",
@@ -1555,9 +1555,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Complete Men's Exam",
     price: "$89",
     blurb:
-      "Examen completo para hombres que evalúa la salud urinaria, la próstata (prevención de cáncer) y los niveles de testosterona, con consulta médica incluida sin costo.",
+      "Revisamos tu salud urinaria, tu próstata (para prevenir el cáncer) y tu nivel de testosterona. La consulta médica viene incluida, sin costo adicional.",
     blurbEn:
-      "A complete exam for men that evaluates urinary health, the prostate (cancer prevention) and testosterone levels, with a medical consultation included at no cost.",
+      "We check your urinary health, your prostate (for cancer prevention) and your testosterone level. The medical consultation is included at no extra cost.",
     includes: [
       "Examen de orina",
       "Examen de próstata (prevención de cáncer)",
@@ -1582,9 +1582,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Men's Complete Checkup",
     price: "$149",
     blurb:
-      "Chequeo integral para el hombre con panel de laboratorio ampliado: PSA, testosterona y examen general de sangre, más examen de orina y consulta médica gratis. Promoción por tiempo limitado.",
+      "Panel de laboratorio ampliado para el hombre: PSA, testosterona y examen general de sangre, además de examen de orina y consulta médica gratis. Es una promoción por tiempo limitado.",
     blurbEn:
-      "A comprehensive men's checkup with an extended lab panel: PSA, testosterone and complete blood work, plus a free urine test and medical consultation. Limited-time promotion.",
+      "An expanded lab panel for men: PSA, testosterone and a general blood test, along with a urine test and a free medical consultation. This is a limited-time promotion.",
     includes: [
       "PSA (antígeno prostático)",
       "Testosterona",
@@ -1610,9 +1610,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Women's Hormone Panel",
     price: "$250",
     blurb:
-      "Evaluación completa de tu salud hormonal, ideal para valorar desequilibrios hormonales, problemas menstruales, fertilidad, tiroides, menopausia y cambios hormonales, con resultados precisos y atención profesional.",
+      "Si tu ciclo cambió, buscas embarazo, sospechas de la tiroides o estás entrando en la menopausia, este perfil evalúa tu salud hormonal con resultados precisos y atención profesional.",
     blurbEn:
-      "A complete evaluation of your hormonal health, ideal for assessing hormonal imbalances, menstrual problems, fertility, thyroid, menopause and hormonal changes, with accurate results and professional care.",
+      "If your cycle changed, you are trying to conceive, you suspect your thyroid or you are entering menopause, this profile evaluates your hormonal health with accurate results and professional care.",
     includes: [
       "Perfil hormonal femenino completo",
       "Evaluación de desequilibrios hormonales",
@@ -1636,9 +1636,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Women's Intimate Health",
     price: "$69",
     blurb:
-      "¿Picazón, flujo o mal olor? No lo ignores, puede ser una infección. Paquete de salud íntima femenina con cultivo íntimo, consulta médica y examen de orina gratis. Oferta por tiempo limitado.",
+      "Picazón, flujo o mal olor pueden indicar una infección; mejor no dejarlo pasar. Incluye cultivo íntimo y consulta médica, con el examen de orina gratis. Oferta por tiempo limitado.",
     blurbEn:
-      "Itching, discharge or odor? Don't ignore it — it may be an infection. Women's intimate health package with intimate culture, medical consultation and a free urine test. Limited-time offer.",
+      "Itching, discharge or odor can point to an infection; better not to let it go. Includes an intimate culture and a medical consultation, with a free urine test. Limited-time offer.",
     includes: [
       "Cultivo íntimo",
       "Consulta médica",
@@ -1660,9 +1660,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Men's Intimate Health",
     price: "$69",
     blurb:
-      "¿Ardor al orinar? Paquete de salud íntima masculina con cultivo uretral, examen de orina y consulta médica para detectar y tratar infecciones a tiempo.",
+      "El ardor al orinar tiene causa y tratamiento. Con cultivo uretral, examen de orina y consulta médica detectamos la infección y la tratamos a tiempo.",
     blurbEn:
-      "Burning when urinating? Men's intimate health package with urethral culture, urine test and medical consultation to detect and treat infections early.",
+      "Burning when you urinate has a cause and a treatment. With a urethral culture, a urine test and a medical consultation we detect the infection and treat it in time.",
     includes: [
       "Cultivo uretral",
       "Examen de orina",
@@ -1684,9 +1684,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Blood Panel + Vitamin B12",
     price: "$99",
     blurb:
-      "Examen general de sangre más inyección de vitamina B12 para cuidar tu salud y recuperar energía y bienestar. Pregunta por tu membresía para aprovechar más beneficios.",
+      "Examen general de sangre y una inyección de vitamina B12 para cuidarte y recuperar energía. En recepción pregunta por tu membresía y sus beneficios.",
     blurbEn:
-      "Complete blood panel plus a vitamin B12 injection to care for your health and restore energy and well-being. Ask about our membership for more benefits.",
+      "A general blood test and a vitamin B12 injection to look after yourself and regain energy. At the front desk, ask about your membership and its benefits.",
     includes: [
       "Examen general de sangre",
       "Inyección de vitamina B12"
@@ -1706,9 +1706,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Complete STD Testing",
     price: "$250",
     blurb:
-      "Panel completo de detección de enfermedades de transmisión sexual: RPR (sífilis), VIH, herpes, clamidia y gonorrea. Atención confidencial y profesional. ¡Decide cuidarte!",
+      "Cuidarte también es hacerte la prueba: el panel detecta sífilis (RPR), VIH, herpes, clamidia y gonorrea, con atención profesional y confidencial.",
     blurbEn:
-      "Complete sexually transmitted disease screening panel: RPR (syphilis), HIV, herpes, chlamydia and gonorrhea. Confidential, professional care. Choose to take care of yourself!",
+      "Looking after yourself includes getting tested: the panel detects syphilis (RPR), HIV, herpes, chlamydia and gonorrhea, with professional, confidential care.",
     includes: [
       "RPR (sífilis)",
       "VIH",
