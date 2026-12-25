@@ -36,7 +36,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz3.com/promociones  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacruz3.com/en/promociones  — cambiada 2026-12-25
 
-## Tanda 122
+## Tanda 130
 
 - [ ] https://www.clinicahispanacruz3.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-08-26 · indexada · 238 impr.
 - [ ] https://www.clinicahispanacruz3.com/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-09-21 · indexada · pedida 2026-12-11 · 137 impr.
@@ -49,7 +49,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz3.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-07-21 · indexada · pedida 2026-11-02 · 25 impr.
 - [ ] https://www.clinicahispanacruz3.com/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-07-21 · indexada · pedida 2026-12-09 · 16 impr.
 
-## Tanda 123
+## Tanda 131
 
 - [ ] https://www.clinicahispanacruz3.com/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-09-23 · indexada · 12 impr.
 - [ ] https://www.clinicahispanacruz3.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-09-19 · indexada · pedida 2026-11-11 · 11 impr.
@@ -62,7 +62,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz3.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-09-23 · indexada · pedida 2026-11-28 · 30 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-07-24 · indexada · pedida 2026-12-15 · 17 impr.
 
-## Tanda 124
+## Tanda 132
 
 - [ ] https://www.clinicahispanacruz3.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-10-09 · rastreada 2026-07-21 · indexada · 16 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-07-21 · indexada · 15 impr.
@@ -75,7 +75,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz3.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-07-21 · indexada · pedida 2026-11-03 · 8 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-07-21 · indexada · pedida 2026-12-08 · 6 impr.
 
-## Tanda 125
+## Tanda 133
 
 - [ ] https://www.clinicahispanacruz3.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-07-21 · indexada · 5 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-07-21 · indexada · 4 impr.
@@ -88,7 +88,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz3.com/en/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-07-21 · indexada · pedida 2026-12-22 · 1 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-09-22 · indexada · 1 impr.
 
-## Tanda 126
+## Tanda 134
 
 - [ ] https://www.clinicahispanacruz3.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-09-23 · indexada · pedida 2026-12-09 · 1 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-07-21 · indexada · pedida 2026-12-15 · 1 impr.
@@ -101,7 +101,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz3.com/blog/chequeo-adolescente-peso-presion-vacunas  — cambiada 2026-11-03 · sin datos de inspección · pedida 2026-11-03 · 0 impr.
 - [ ] https://www.clinicahispanacruz3.com/blog/diabetes-corazon-riesgo-cardiovascular  — cambiada 2026-10-27 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
 
-## Tanda 127
+## Tanda 135
 
 - [ ] https://www.clinicahispanacruz3.com/blog/diabetes-infecciones-urinarias-prevencion  — cambiada 2026-11-29 · sin datos de inspección · pedida 2026-12-04 · 0 impr.
 - [ ] https://www.clinicahispanacruz3.com/blog/gastritis-acidez-fiestas-cuando-consultar  — cambiada 2026-12-08 · sin datos de inspección · pedida 2026-12-08 · 0 impr.
@@ -114,7 +114,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz3.com/en/blog/chequeo-adolescente-peso-presion-vacunas  — cambiada 2026-11-03 · sin datos de inspección · pedida 2026-11-03 · 0 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/blog/diabetes-corazon-riesgo-cardiovascular  — cambiada 2026-10-27 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
 
-## Tanda 128
+## Tanda 136
 
 - [ ] https://www.clinicahispanacruz3.com/en/blog/diabetes-infecciones-urinarias-prevencion  — cambiada 2026-11-29 · sin datos de inspección · pedida 2026-12-04 · 0 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/blog/gastritis-acidez-fiestas-cuando-consultar  — cambiada 2026-12-08 · sin datos de inspección · pedida 2026-12-08 · 0 impr.
