@@ -251,7 +251,7 @@
   "promotions": {
     "eyebrow": "Promotions",
     "title": "Health Promotions & Packages",
-    "subtitle": "Medical packages from Clínica Hispana Cruz #3 at affordable prices. On S Braeswood Blvd, Houston: care in Spanish, no appointment or insurance.",
+    "subtitle": "Special prices on checkups, lab work and intimate health at Clínica Hispana Cruz #3 on S Braeswood Blvd. No appointment, no insurance, and everything explained in Spanish.",
     "viewAll": "View all promotions",
     "viewPromotion": "View promotion",
     "viewDetail": "View details",
@@ -270,7 +270,7 @@
     "reviewsSuffix": "+ reviews on Google",
     "pageEyebrow": "Promotions",
     "pageTitle": "Promotions at Our Hispanic Clinic in Houston",
-    "pageSubtitle": "Well-priced packages at Clínica Hispana Cruz #3: in Spanish, walk-ins welcome, no insurance.",
+    "pageSubtitle": "Special prices on checkups, lab work and intimate health on S Braeswood Blvd.",
     "pricing": {
       "title": "Reference prices for our packages",
       "subtitle": "Self-pay prices, no insurance needed. Each package includes what is listed in its promotion.",
@@ -281,11 +281,11 @@
     "faqTitle": "Frequently asked questions about promotions",
     "faq": {
       "q1": "How long are the promotions available?",
-      "a1": "Limited-time promotions at Clínica Hispana Cruz #3. Confirm the price by phone before visiting S Braeswood Blvd, Houston.",
+      "a1": "We keep them for a season and post here when they change. Since the price can move, confirm it with a call before coming to S Braeswood Blvd.",
       "q2": "Do I need an appointment or medical insurance?",
-      "a2": "No insurance at Clínica Hispana Cruz #3: self-pay. Walk in on S Braeswood Blvd, Houston, or schedule if you prefer.",
+      "a2": "Neither an appointment nor insurance: you arrive, choose your package and pay for it directly at Cruz #3. Booking a time is possible if you prefer, but not required.",
       "q3": "How do I book a promotion?",
-      "a3": "Call Clínica Hispana Cruz #3, tap Get directions to S Braeswood Blvd, Houston, or send the form; we call you.",
+      "a3": "Come to the clinic and ask for the package by name, or get ahead with a call or the form on this page so we can contact you.",
       "q4": "How much does a general checkup cost at the clinic?",
       "a4": "Our Complete General Checkup is {price} on promotion and includes a general blood panel, A1C, urinalysis and a medical consultation at no extra cost. It is a self-pay price, no insurance required.",
       "q5": "How much does a women's or men's checkup cost?",
