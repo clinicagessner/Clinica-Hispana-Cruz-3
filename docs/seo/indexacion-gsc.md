@@ -6,31 +6,28 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz3.com/`, cuenta **clinicahcruz3@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-24; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 100 de 108 URLs del sitemap indexadas · 8 sin indexar (5 rastreada sin indexar · 2 sin datos · 1 descubierta sin indexar).
+**Estado (actualizado 2026-12-25; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 100 de 108 URLs del sitemap indexadas · 8 sin indexar (5 rastreada sin indexar · 2 sin datos · 1 descubierta sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 7 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 2 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-29).
 <!-- /tandas:auto -->
 
-## Tanda 111 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+## Tanda 111 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026
 
 - [ ] https://www.clinicahispanacruz3.com/promociones  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacruz3.com/en/promociones  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacruz3.com/  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacruz3.com/en  — cambiada 2026-12-25
-
-## Tanda 112 — cambios del 2026-12-25 (Textos de servicio con redacción propia)
-
 - [ ] https://www.clinicahispanacruz3.com/services/ginecologia  — cambiada 2026-12-25
-
-## Tanda 113 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
-
 - [ ] https://www.clinicahispanacruz3.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanacruz3.com/services/extraccion-implantes  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanacruz3.com/services/drenaje-abscesos  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanacruz3.com/services/unas-encarnadas  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanacruz3.com/services/salud-hombre  — cambiada 2026-12-24
+
+## Tanda 113 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
+
 - [ ] https://www.clinicahispanacruz3.com/services/vacunas  — cambiada 2026-12-24
 - [ ] https://www.clinicahispanacruz3.com/services/prueba-strep  — cambiada 2026-12-24
 
