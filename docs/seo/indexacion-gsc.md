@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-29).
 <!-- /tandas:auto -->
 
-## Tanda 113 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026
+## Tanda 113 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
 
-- [ ] https://www.clinicahispanacruz3.com/services/vacunas  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacruz3.com/services/prueba-strep  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacruz3.com/services  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz3.com/en/services  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz3.com/services/examen-dot  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz3.com/services/examenes-sangre  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz3.com/services/sueros-vitaminados  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz3.com/services/electrocardiograma  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz3.com/en/services/examen-dot  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz3.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · 317 impr.
+- [x] https://www.clinicahispanacruz3.com/services/vacunas  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz3.com/services/prueba-strep  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz3.com/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz3.com/en/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz3.com/services/examen-dot  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz3.com/services/examenes-sangre  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz3.com/services/sueros-vitaminados  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz3.com/services/electrocardiograma  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz3.com/en/services/examen-dot  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz3.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · 317 impr.
 
 ## Tanda 122
 
