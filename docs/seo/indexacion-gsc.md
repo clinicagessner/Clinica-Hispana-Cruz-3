@@ -13,18 +13,26 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-29).
 <!-- /tandas:auto -->
 
-## Tanda 114  📨 ENVIADA 27/12/2026
+## Tanda 119 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12)
 
-- [ ] https://www.clinicahispanacruz3.com  — cambiada 2026-12-27 · rastreada 2026-12-21 · indexada · pedida 2026-12-25 · 9325 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-12-08 · 237 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-11-13 · indexada · pedida 2026-12-11 · 152 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-12-18 · indexada · pedida 2026-11-02 · 101 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-12-14 · indexada · pedida 2026-12-08 · 79 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-11-02 · 60 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · 59 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-11-02 · indexada · pedida 2026-12-15 · 55 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-10-26 · indexada · pedida 2026-11-28 · 47 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · pedida 2026-12-15 · 43 impr.
+- [ ] https://www.clinicahispanacruz3.com/services/curacion-heridas  — cambiada 2026-12-28
+- [ ] https://www.clinicahispanacruz3.com/services/farmacia  — cambiada 2026-12-28
+- [ ] https://www.clinicahispanacruz3.com/services/prueba-tuberculosis  — cambiada 2026-12-28
+- [ ] https://www.clinicahispanacruz3.com/services/suturas-heridas  — cambiada 2026-12-28
+- [ ] https://www.clinicahispanacruz3.com/services/ultrasonido  — cambiada 2026-12-28
+
+## Tanda 114  📨 ENVIADA 27/12/2026  ✅ PEDIDA 27/12/2026
+
+- [x] https://www.clinicahispanacruz3.com  — cambiada 2026-12-27 · rastreada 2026-12-21 · indexada · pedida 2026-12-25 · 9325 impr.
+- [x] https://www.clinicahispanacruz3.com/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-12-08 · 237 impr.
+- [x] https://www.clinicahispanacruz3.com/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-11-13 · indexada · pedida 2026-12-11 · 152 impr.
+- [x] https://www.clinicahispanacruz3.com/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-12-18 · indexada · pedida 2026-11-02 · 101 impr.
+- [x] https://www.clinicahispanacruz3.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-12-14 · indexada · pedida 2026-12-08 · 79 impr.
+- [x] https://www.clinicahispanacruz3.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-11-02 · 60 impr.
+- [x] https://www.clinicahispanacruz3.com/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · 59 impr.
+- [x] https://www.clinicahispanacruz3.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-11-02 · indexada · pedida 2026-12-15 · 55 impr.
+- [x] https://www.clinicahispanacruz3.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-10-26 · indexada · pedida 2026-11-28 · 47 impr.
+- [x] https://www.clinicahispanacruz3.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · pedida 2026-12-15 · 43 impr.
 
 ## Tanda 115
 
