@@ -14,16 +14,26 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 120  📨 ENVIADA 29/12/2026
 
+- [ ] https://www.clinicahispanacruz3.com/blog/ciatica-dolor-nalga-pierna-sentado-hormigueo  — post nuevo 2026-12-29 (blog semanal)
+- [ ] https://www.clinicahispanacruz3.com/en/blog/ciatica-dolor-nalga-pierna-sentado-hormigueo  — post nuevo 2026-12-29 (blog semanal)
+- [ ] https://www.clinicahispanacruz3.com/services/condiciones-cronicas  — post nuevo 2026-12-29 (blog semanal)
+- [ ] https://www.clinicahispanacruz3.com/en/services/condiciones-cronicas  — post nuevo 2026-12-29 (blog semanal)
+- [ ] https://www.clinicahispanacruz3.com/services/examenes-sangre  — post nuevo 2026-12-29 (blog semanal)
+- [ ] https://www.clinicahispanacruz3.com/en/services/examenes-sangre  — post nuevo 2026-12-29 (blog semanal)
+- [ ] https://www.clinicahispanacruz3.com/services/prueba-embarazo  — post nuevo 2026-12-29 (blog semanal)
+- [ ] https://www.clinicahispanacruz3.com/en/services/prueba-embarazo  — post nuevo 2026-12-29 (blog semanal)
 - [ ] https://www.clinicahispanacruz3.com  — cambiada 2026-12-29 · rastreada 2026-12-28 · indexada · pedida 2026-12-27 · 8799 impr.
 - [ ] https://www.clinicahispanacruz3.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-10-29 · indexada · pedida 2026-10-18 · 24 impr.
-- [ ] https://www.clinicahispanacruz3.com/en  — cambiada 2026-12-29 · rastreada 2026-12-27 · indexada · pedida 2026-12-25 · 1683 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-09-24 · indexada · pedida 2026-12-11 · 18 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-12-15 · 13 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-09-19 · indexada · pedida 2026-11-11 · 10 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-10-29 · indexada · pedida 2026-12-08 · 8 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-07-21 · rastreada sin indexar · pedida 2026-12-08 · 8 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-10-18 · indexada · pedida 2026-11-04 · 7 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-02 · indexada · pedida 2026-11-11 · 6 impr.
+## Tanda 124 — cambios del 2026-12-29 (devueltas de la tanda enviada el 29/12 para dejar sitio al post nuevo)
+
+- [ ] https://www.clinicahispanacruz3.com/en  — cambiada 2026-12-29
+- [ ] https://www.clinicahispanacruz3.com/en/services/farmacia  — cambiada 2026-12-29
+- [ ] https://www.clinicahispanacruz3.com/en/services/vacunas  — cambiada 2026-12-29
+- [ ] https://www.clinicahispanacruz3.com/en/services/drenaje-abscesos  — cambiada 2026-12-29
+- [ ] https://www.clinicahispanacruz3.com/en/services/examen-heces  — cambiada 2026-12-29
+- [ ] https://www.clinicahispanacruz3.com/en/services/ultrasonido  — cambiada 2026-12-29
+- [ ] https://www.clinicahispanacruz3.com/en/services/sueros-vitaminados  — cambiada 2026-12-29
+- [ ] https://www.clinicahispanacruz3.com/en/services/alergias  — cambiada 2026-12-29
 
 ## Tanda 123
 
@@ -46,10 +56,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz3.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-09 · rastreada 2026-09-15 · indexada · 4 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-10-12 · indexada · 4 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-11-14 · indexada · pedida 2026-10-18 · 4 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-07-22 · rastreada sin indexar · pedida 2026-12-22 · 3 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-09-21 · indexada · pedida 2026-12-15 · 3 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-11-21 · indexada · 3 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-11-13 · indexada · pedida 2026-12-22 · 2 impr.
 - [ ] https://www.clinicahispanacruz3.com/en/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-07-21 · rastreada sin indexar · pedida 2026-12-15 · 0 impr.
 
 ## Historial (tandas pedidas)
