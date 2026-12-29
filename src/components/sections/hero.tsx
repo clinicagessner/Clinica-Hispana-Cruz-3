@@ -160,14 +160,14 @@ export async function Hero() {
               className="flex items-center gap-2 hover:text-white transition-colors"
             >
               <MapPin className="size-5 shrink-0" weight="fill" />
-              <span className="text-sm">
+              <span className="text-sm sm:whitespace-nowrap">
                 {CONTACT_INFO.address}, {CONTACT_INFO.city}, {CONTACT_INFO.state} {CONTACT_INFO.zip}
               </span>
             </a>
             <div className="hidden sm:block w-px h-5 bg-white/30" aria-hidden="true" />
             <div className="flex items-center gap-2">
               <Clock className="size-5 shrink-0" weight="fill" />
-              <span className="text-sm">{t("hours")}</span>
+              <span className="text-sm sm:whitespace-nowrap">{t("hours")}</span>
             </div>
           </div>
         </div>
