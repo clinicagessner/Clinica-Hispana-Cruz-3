@@ -12,18 +12,18 @@ Propiedad: `https://www.clinicahispanacruz3.com/`, cuenta **clinicahcruz3@gmail.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 119 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12)  📨 ENVIADA 28/12/2026
+## Tanda 119 — cambios del 2026-12-28 (devueltas por error de GSC el 27/12)  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
 
-- [ ] https://www.clinicahispanacruz3.com/services/curacion-heridas  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanacruz3.com/services/farmacia  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanacruz3.com/services/prueba-tuberculosis  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanacruz3.com/services/suturas-heridas  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanacruz3.com/services/ultrasonido  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanacruz3.com/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-11-23 · indexada · pedida 2026-12-09 · 46 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-12-22 · 33 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-12-21 · indexada · pedida 2026-11-03 · 32 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-12-08 · 26 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-11 · indexada · pedida 2026-11-11 · 25 impr.
+- [x] https://www.clinicahispanacruz3.com/services/curacion-heridas  — cambiada 2026-12-28
+- [x] https://www.clinicahispanacruz3.com/services/farmacia  — cambiada 2026-12-28
+- [x] https://www.clinicahispanacruz3.com/services/prueba-tuberculosis  — cambiada 2026-12-28
+- [x] https://www.clinicahispanacruz3.com/services/suturas-heridas  — cambiada 2026-12-28
+- [x] https://www.clinicahispanacruz3.com/services/ultrasonido  — cambiada 2026-12-28
+- [x] https://www.clinicahispanacruz3.com/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-11-23 · indexada · pedida 2026-12-09 · 46 impr.
+- [x] https://www.clinicahispanacruz3.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-12-22 · 33 impr.
+- [x] https://www.clinicahispanacruz3.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-12-21 · indexada · pedida 2026-11-03 · 32 impr.
+- [x] https://www.clinicahispanacruz3.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-12-08 · 26 impr.
+- [x] https://www.clinicahispanacruz3.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-11 · indexada · pedida 2026-11-11 · 25 impr.
 
 ## Tanda 120
 
