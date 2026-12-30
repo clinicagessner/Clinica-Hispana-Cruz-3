@@ -12,6 +12,16 @@ Propiedad: `https://www.clinicahispanacruz3.com/`, cuenta **clinicahcruz3@gmail.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
+## Tanda 127 — cambios del 2026-12-31 (devueltas por error de GSC el 30/12)
+
+- [ ] https://www.clinicahispanacruz3.com/en/services/drenaje-abscesos  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanacruz3.com/en/services/examen-heces  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanacruz3.com/en/services/farmacia  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanacruz3.com/en/services/sueros-vitaminados  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanacruz3.com/en/services/ultrasonido  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanacruz3.com/en/services/vacunas  — cambiada 2026-12-31
+- [ ] https://www.clinicahispanacruz3.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-31
+
 ## Tanda 120
 
 - [ ] https://www.clinicahispanacruz3.com/blog/ciatica-dolor-nalga-pierna-sentado-hormigueo  — post nuevo 2026-12-29 (blog semanal)
@@ -23,18 +33,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz3.com/services/prueba-embarazo  — post nuevo 2026-12-29 (blog semanal)
 - [ ] https://www.clinicahispanacruz3.com/en/services/prueba-embarazo  — post nuevo 2026-12-29 (blog semanal)
 
-## Tanda 124 — cambios del 2026-12-29 (devueltas de la tanda enviada el 29/12 para dejar sitio al post nuevo)  📨 ENVIADA 30/12/2026
+## Tanda 124 — cambios del 2026-12-29 (devueltas de la tanda enviada el 29/12 para dejar sitio al post nuevo)  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
 
-- [ ] https://www.clinicahispanacruz3.com/en  — cambiada 2026-12-29
-- [ ] https://www.clinicahispanacruz3.com/en/services/farmacia  — cambiada 2026-12-29
-- [ ] https://www.clinicahispanacruz3.com/en/services/vacunas  — cambiada 2026-12-29
-- [ ] https://www.clinicahispanacruz3.com/en/services/drenaje-abscesos  — cambiada 2026-12-29
-- [ ] https://www.clinicahispanacruz3.com/en/services/examen-heces  — cambiada 2026-12-29
-- [ ] https://www.clinicahispanacruz3.com/en/services/ultrasonido  — cambiada 2026-12-29
-- [ ] https://www.clinicahispanacruz3.com/en/services/sueros-vitaminados  — cambiada 2026-12-29
-- [ ] https://www.clinicahispanacruz3.com/en/services/alergias  — cambiada 2026-12-29
-- [ ] https://www.clinicahispanacruz3.com  — cambiada 2026-12-29 · rastreada 2026-12-28 · indexada · pedida 2026-12-27 · 8799 impr.
-- [ ] https://www.clinicahispanacruz3.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-10-29 · indexada · pedida 2026-10-18 · 24 impr.
+- [x] https://www.clinicahispanacruz3.com/en  — cambiada 2026-12-29
+- [x] https://www.clinicahispanacruz3.com/en/services/farmacia  — cambiada 2026-12-29
+- [x] https://www.clinicahispanacruz3.com/en/services/vacunas  — cambiada 2026-12-29
+- [x] https://www.clinicahispanacruz3.com/en/services/drenaje-abscesos  — cambiada 2026-12-29
+- [x] https://www.clinicahispanacruz3.com/en/services/examen-heces  — cambiada 2026-12-29
+- [x] https://www.clinicahispanacruz3.com/en/services/ultrasonido  — cambiada 2026-12-29
+- [x] https://www.clinicahispanacruz3.com/en/services/sueros-vitaminados  — cambiada 2026-12-29
+- [x] https://www.clinicahispanacruz3.com/en/services/alergias  — cambiada 2026-12-29
+- [x] https://www.clinicahispanacruz3.com  — cambiada 2026-12-29 · rastreada 2026-12-28 · indexada · pedida 2026-12-27 · 8799 impr.
+- [x] https://www.clinicahispanacruz3.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-10-29 · indexada · pedida 2026-10-18 · 24 impr.
 
 ## Tanda 125
 
