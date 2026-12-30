@@ -34,8 +34,10 @@ export const serviceOptions = [
   ...SERVICES.map((service) => ({
     value: service.id,
     label: service.title,
+    // Nombre que la web ya publica en inglés; si faltara, se muestra el español.
+    labelEn: service.titleEn ?? service.title,
   })),
-  { value: "otro", label: "Otro Servicio" },
+  { value: "otro", label: "Otro Servicio", labelEn: "Other service" },
 ];
 
 export const contactFormSchemaEn = z.object({
