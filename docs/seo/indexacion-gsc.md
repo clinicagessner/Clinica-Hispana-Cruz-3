@@ -12,18 +12,18 @@ Propiedad: `https://www.clinicahispanacruz3.com/`, cuenta **clinicahcruz3@gmail.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 127 — cambios del 2026-12-31 (devueltas por error de GSC el 30/12)  📨 ENVIADA 31/12/2026
+## Tanda 127 — cambios del 2026-12-31 (devueltas por error de GSC el 30/12)  📨 ENVIADA 31/12/2026  ✅ PEDIDA 31/12/2026
 
-- [ ] https://www.clinicahispanacruz3.com/en/services/drenaje-abscesos  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanacruz3.com/en/services/examen-heces  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanacruz3.com/en/services/farmacia  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanacruz3.com/en/services/sueros-vitaminados  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanacruz3.com/en/services/ultrasonido  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanacruz3.com/en/services/vacunas  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanacruz3.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanacruz3.com/blog/ciatica-dolor-nalga-pierna-sentado-hormigueo  — cambiada 2026-12-29 · sin datos de inspección · 0 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · pedida 2026-11-03 · 6 impr.
-- [ ] https://www.clinicahispanacruz3.com/en/services/ginecologia  — cambiada 2026-12-25 · rastreada 2026-11-13 · indexada · pedida 2026-11-20 · 6 impr.
+- [x] https://www.clinicahispanacruz3.com/en/services/drenaje-abscesos  — cambiada 2026-12-31
+- [x] https://www.clinicahispanacruz3.com/en/services/examen-heces  — cambiada 2026-12-31
+- [x] https://www.clinicahispanacruz3.com/en/services/farmacia  — cambiada 2026-12-31
+- [x] https://www.clinicahispanacruz3.com/en/services/sueros-vitaminados  — cambiada 2026-12-31
+- [x] https://www.clinicahispanacruz3.com/en/services/ultrasonido  — cambiada 2026-12-31
+- [x] https://www.clinicahispanacruz3.com/en/services/vacunas  — cambiada 2026-12-31
+- [x] https://www.clinicahispanacruz3.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-31
+- [x] https://www.clinicahispanacruz3.com/blog/ciatica-dolor-nalga-pierna-sentado-hormigueo  — cambiada 2026-12-29 · sin datos de inspección · 0 impr.
+- [x] https://www.clinicahispanacruz3.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · pedida 2026-11-03 · 6 impr.
+- [x] https://www.clinicahispanacruz3.com/en/services/ginecologia  — cambiada 2026-12-25 · rastreada 2026-11-13 · indexada · pedida 2026-11-20 · 6 impr.
 
 ## Tanda 128
 
